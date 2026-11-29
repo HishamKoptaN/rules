@@ -65,6 +65,7 @@ rules/
 
 ## `projects/` — Project Topology
 - [[rules-project-topology]] — طوبولوجيا المشاريع: الاستضافة والبيئات والروابط ومخطط الـ manifest الذي يتبعه الوكلاء.
+- [[rules-repository-split]] — كل منتج مقسّم إلى مستودعات منفصلة (client/dashboard/api/docs) بأسماء `<product>_<part>`.
 
 ## `laravel/` — Laravel Projects
 - [[rules-feature-structure]] — بنية Features/Modules بطبقات Domain/Data/Present بدل البنية الافتراضية.
