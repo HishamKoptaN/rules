@@ -1,6 +1,6 @@
 ---
 name: suggestions
-description: Interactive suggestions — post-task actions execute on click; pre-execution fix/feature options are chosen then approved before execution
+description: Interactive post-task suggestions execute on click; pre-execution choices/approval apply only to exceptions defined in rules-autonomy-first
 metadata:
   type: feedback
 ---
@@ -17,13 +17,16 @@ At the end of every completed task or response, you MUST provide 2 to 3 concise,
 - Standing git rules still apply: only offer merge or destructive actions when already authorized by the user or by the rules.
 - Never offer PR creation as a suggestion — pull requests are created automatically on push; see [[rules-pull-requests]].
 - NEVER offer branch cleanup or deletion of merged branches as a suggestion or an option — the agent MUST perform it automatically as soon as a branch is merged into `dev` (or becomes `[gone]`), without asking for confirmation or a click; see [[rules-branch-cleanup]] and [[rules-merge-into-dev]].
+- Do NOT present choices or ask for approval for ordinary execution decisions — pick the best option and keep working; see [[rules-autonomy-first]]. Only its exception cases allow a question.
 
 ## Style
 - Keep options short so the user can quickly tap them on mobile without typing.
 - Prefer concrete actions over vague ideas ("Run the widget tests" rather than "Consider testing").
 
 ## Pre-Execution Suggestions (Fix / Implementation)
-When the user asks what to fix, change, or build — or whenever you propose a plan before touching code — you MUST NOT start implementing and MUST NOT send a plain markdown bullet list.
+This flow applies **only** to the exception cases in [[rules-autonomy-first]] (destructive or protected actions, missing data, or an explicit request for options). For all normal tasks the agent picks the best option and executes immediately — no choices, no approval question, no waiting.
+
+When an exception applies:
 
 - Present 2–4 concrete options through the interactive question/choices tool so they render as selectable buttons. Set `multiple: true` when the options can be carried out together; keep it `false` when they are mutually exclusive.
 - Each option MUST be a self-contained executable change with a short scope label (e.g. "Fix signup crash", "Unify entity types", "Enable login validation").

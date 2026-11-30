@@ -113,3 +113,4 @@ Each rule group lives in its own folder by specialty.
 @[Change Summary Rule](meta/summary/rules-change-summary.md)
 @[Non-Production Mode Rule](meta/flags/rules-non-production-mode.md)
 @[Headless Service Access Rule](meta/integrations/rules-headless-service-access.md)
+@[Autonomy First Rule](meta/autonomy/rules-autonomy-first.md)
