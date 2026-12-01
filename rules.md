@@ -62,6 +62,7 @@ rules/
 ## `packages/` — Stack & Dependencies
 - [[rules-packages]] — حزم الـ Baseline، حزمك الداخلية، dev dependencies، والحزم الممنوعة.
 - [[rules-packages-add-ons]] — dev dependencies، حزم الميزات، الحزم الممنوعة، وقواعد إضافة الحزم.
+- [[rules-error-handler-package]] — استخدام `error_handler` كمكتبة git لكل معالجة أخطاء، دون كود مخصص داخل المشاريع.
 
 ## `projects/` — Project Topology
 - [[rules-project-topology]] — طوبولوجيا المشاريع: الاستضافة والبيئات والروابط ومخطط الـ manifest الذي يتبعه الوكلاء.
