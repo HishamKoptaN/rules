@@ -19,6 +19,18 @@ At the end of every completed task or response, you MUST provide 2 to 3 concise,
 - NEVER offer branch cleanup or deletion of merged branches as a suggestion or an option — the agent MUST perform it automatically as soon as a branch is merged into `dev` (or becomes `[gone]`), without asking for confirmation or a click; see [[rules-branch-cleanup]] and [[rules-merge-into-dev]].
 - Do NOT present choices or ask for approval for ordinary execution decisions — pick the best option and keep working; see [[rules-autonomy-first]]. Only its exception cases allow a question.
 
+## Automation Events (Repo Checks & Suggestions)
+Applies to every scheduled/event-driven automation that inspects repositories and proposes suggestions (e.g. CI/Actions audits, repo health scans, code-review checks).
+
+- NEVER output findings as plain markdown bullets and NEVER execute them unilaterally.
+- Convert the findings into 2–4 concise, self-contained, directly executable options and present them via the interactive question/choices tool with `multiple: true`, so the user can select several from one list in a single tap batch.
+- Each option must name the concrete action and its scope (e.g. "Fix failing test in <repo>", "Add missing lint step"), phrased from the user's perspective.
+- Wait for the user to choose and press confirm / تأكيد. On that **single** confirmation, EXECUTE **all selected options** in one batch — there is NO second approval round for automation events (unlike Pre-Execution Suggestions above).
+- Order dependent steps logically and apply [[rules-git-granularity]] to each executed option (isolated branch/worktree, one atomic commit, ≤150 lines, ≤5 files).
+- If a chosen action needs another decision, present a fresh multi-select list the same way.
+- Keep protected-branch, no-force-push, no-destructive and no-PR rules intact (see [[rules-prod-invisible]], [[rules-pull-requests]], [[rules-branch-cleanup]]).
+- If there are no actionable findings, report that briefly instead of showing an empty choice list.
+
 ## Style
 - Keep options short so the user can quickly tap them on mobile without typing.
 - Prefer concrete actions over vague ideas ("Run the widget tests" rather than "Consider testing").
