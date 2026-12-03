@@ -94,6 +94,7 @@ Each rule group lives in its own folder by specialty.
 
 ## `projects/` — Project Topology
 @[Project Topology Rules](projects/rules-project-topology.md)
+@[Multi-Platform CI Rule](projects/rules-multi-platform-ci.md)
 
 ## `laravel/` — Laravel Projects
 @[Laravel Feature Structure](laravel/rules-feature-structure.md)
