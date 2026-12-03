@@ -63,6 +63,7 @@ Each rule group lives in its own folder by specialty.
 @[Worktree Rules](git/worktrees/rules-worktrees.md)
 @[Branch Cleanup Advanced](git/branch-cleanup/rules-branch-cleanup-advanced.md)
 @[Pull Before Modify](git/rules-pull-before-modify.md)
+@[Sync Repo Before & After](git/sync/rules-sync-repo-before-after.md)
 @[No Secrets Rule](git/security/rules-no-secrets.md)
 @[Lint Before Push Rule](git/quality/rules-lint-before-push.md)
 @[Commit File Limit Rule](git/commit-limits/rules-commit-file-limit.md)
@@ -91,9 +92,11 @@ Each rule group lives in its own folder by specialty.
 ## `packages/` — Stack & Dependencies
 @[Stack Packages & pubspec Baseline](packages/rules-packages.md)
 @[Packages Add-Ons](packages/rules-packages-add-ons.md)
+@[Error Handler Package Rule](packages/rules-error-handler.md)
 
 ## `projects/` — Project Topology
 @[Project Topology Rules](projects/rules-project-topology.md)
+@[Repository Split Rule](projects/rules-repository-split.md)
 
 ## `laravel/` — Laravel Projects
 @[Laravel Feature Structure](laravel/rules-feature-structure.md)
@@ -113,3 +116,5 @@ Each rule group lives in its own folder by specialty.
 @[Change Summary Rule](meta/summary/rules-change-summary.md)
 @[Non-Production Mode Rule](meta/flags/rules-non-production-mode.md)
 @[Headless Service Access Rule](meta/integrations/rules-headless-service-access.md)
+@[Git Status Report Rule](meta/reporting/rules-git-status-report.md)
+@[Autonomy First Rule](meta/autonomy/rules-autonomy-first.md)
