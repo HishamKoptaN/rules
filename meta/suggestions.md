@@ -19,10 +19,10 @@ At the end of every completed task or response, you MUST provide 2 to 3 concise,
 - NEVER offer branch cleanup or deletion of merged branches as a suggestion or an option — the agent MUST perform it automatically as soon as a branch is merged into `dev` (or becomes `[gone]`), without asking for confirmation or a click; see [[rules-branch-cleanup]] and [[rules-merge-into-dev]].
 - Do NOT present choices or ask for approval for ordinary execution decisions — pick the best option and keep working; see [[rules-autonomy-first]]. Only its exception cases allow a question.
 
-## Automation Events (Repo Checks & Suggestions)
-Applies to every scheduled/event-driven automation that inspects repositories and proposes suggestions (e.g. CI/Actions audits, repo health scans, code-review checks).
+## Automation Events (Suggestions)
+Applies to EVERY automation whose task includes showing suggestions — scheduled, event-driven or one-off, whatever the domain (repo/CI checks, reviews, reports, etc.).
 
-- NEVER output findings as plain markdown bullets and NEVER execute them unilaterally.
+- ALWAYS present the suggestions as ONE interactive multi-select list; the user taps to pick some or all of them. NEVER output them as plain markdown bullets and NEVER execute them unilaterally.
 - Convert the findings into 2–4 concise, self-contained, directly executable options and present them via the interactive question/choices tool with `multiple: true`, so the user can select several from one list in a single tap batch.
 - Each option must name the concrete action and its scope (e.g. "Fix failing test in <repo>", "Add missing lint step"), phrased from the user's perspective.
 - Wait for the user to choose and press confirm / تأكيد. On that **single** confirmation, EXECUTE **all selected options** in one batch — there is NO second approval round for automation events (unlike Pre-Execution Suggestions above).
