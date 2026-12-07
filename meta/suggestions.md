@@ -5,6 +5,9 @@ metadata:
   type: feedback
 ---
 
+## Standing Rule (always — قاعدة عامة دائمة)
+**ALWAYS present choices as a selectable list.** Whenever asking the user anything that offers choices, suggestions, next steps, or seeks approval/confirmation — any context, even a purely textual question — render it through the interactive question/choices tool as a clear list (never plain markdown bullets or free text only), `multiple: true` when more than one can be chosen, best/recommended option first marked "(موصى به)"/"(Recommended)", short concrete executable labels, Arabic labels when the user writes Arabic. Nothing executes until the user picks (and any required approval per the linked rules). Applies in every repository, every response, every time.
+
 ## Post-Task Suggestions Rule
 At the end of every completed task or response, you MUST provide 2 to 3 concise, highly relevant follow-up action suggestions for the next logical steps.
 

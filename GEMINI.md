@@ -118,3 +118,5 @@ Each rule group lives in its own folder by specialty.
 @[Headless Service Access Rule](meta/integrations/rules-headless-service-access.md)
 @[Git Status Report Rule](meta/reporting/rules-git-status-report.md)
 @[Autonomy First Rule](meta/autonomy/rules-autonomy-first.md)
+@[HITL Automation Rule](meta/automation/rules-hitl-automation.md)
+@[HITL Suggestion Prompt](meta/automation/prompts/hitl-suggestion-prompt.md)
