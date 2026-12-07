@@ -1,6 +1,6 @@
 ---
 name: rules-hitl-suggestion-prompt
-description: Single shared instruction file for all suggestion and report automations — inspect the project, propose technical, functional and logical improvements, wait for selection, then execute with guards
+description: Single shared instruction file for all suggestion automations — inspect the project, propose technical, functional and logical improvements, wait for selection, then execute with guards
 metadata:
   type: feedback
 ---
@@ -39,8 +39,5 @@ metadata:
 - أصغر تغيير آمن + `flutter analyze` و`flutter test` (أو ما يعادله) قبل أي commit.
 - التزامات Conventional Commits صغيرة (≤150 سطراً، ≤5 ملفات)، ودفع الفرع فقط؛ لا دمج ولا إنشاء PR يدوي.
 - أبلغ بما فعلته بالضبط: الفرع، الملفات، نتائج الفحوص، وحالة المستودع المختصرة.
-
-## وضع التقارير (reports)
-تقارير للقراءة فقط: اطبّق «الدورة الجديدة» وعدم تكرار التنبيهات القديمة، وأنتج تقريراً واحداً مختصراً وصادقاً للدورة الحالية. لا تُنفّذ تعديلات. إن احتاج التقرير إصلاحاً، اعرضه كاقتراح وانتظر الاختيار وفق قسم الاقتراحات.
 
 Related: [[rules-hitl-automation]], [[suggestions]], [[rules-git-workflow]], [[rules-pull-before-modify]], [[rules-prod-invisible]]
