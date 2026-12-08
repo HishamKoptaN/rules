@@ -91,6 +91,7 @@ Each rule group lives in its own folder by specialty.
 ## `packages/` — Stack & Dependencies
 @[Stack Packages & pubspec Baseline](packages/rules-packages.md)
 @[Packages Add-Ons](packages/rules-packages-add-ons.md)
+@[Backend Services Rule](packages/rules-backend-services.md)
 
 ## `projects/` — Project Topology
 @[Project Topology Rules](projects/rules-project-topology.md)
