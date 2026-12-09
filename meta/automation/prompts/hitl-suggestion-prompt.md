@@ -32,6 +32,19 @@ metadata:
 2. إضافة ميزات جديدة وفق خطة المنتج والتصاميم المعتمدة.
 3. اكتشاف مشاكل فنية/منطقية (أخطاء analyze، اختبارات فاشلة، dead code، أمن Firestore/API، حالات حافة) وإصلاحها.
 
+## فحص GitHub Actions وحالة الفروع (إلزامي في كل دورة)
+
+### GitHub Actions
+- افحص تشغيلات المشروع: `gh run list --limit 10` (أو `gh run list --repo <owner/repo>`).
+- لكل تشغيل فاشل (`failure` / `timed_out` / `cancelled`): `gh run view <run-id> --log-failed` واستخرج الخطأ الجذري (الملف، السطر، السبب).
+- أبلغني بجدول قصير: الـ workflow، الفرع، الـ commit، الخطأ الجذري، وهل هو عابر أم يحتاج إصلاحاً. أدرج الإصلاح ضمن الاقتراحات إن أمكن.
+
+### حالة الفروع وطلبات السحب
+- `git fetch --prune` ثم `git branch -vv` و`git branch -r`.
+- `gh pr list --state open --json number,headRefName,baseRefName,url,mergeable`.
+- الفروع غير المدمجة في الأساس: `git branch -r --no-merged origin/main` (و`origin/dev` إن وُجد) بعد استبعاد الفروع المحمية وغير المرئية.
+- اعرض ملخصاً: طلبات السحب المفتوحة، الفروع البعيدة غير المدمجة، والفروع التي صارت `[gone]` (تُحذف محلياً تلقائياً وفق قواعد التنظيف).
+
 ## حماية الكود عند التنفيذ
 - `git fetch origin` + `git status`؛ أي تعديلات غير محفوظة أو تعارض يوقف التنفيذ.
 - فرع `feature/<name>` أو `fix/<name>` من أحدث `origin/dev`؛ لا لمس الفروع المحمية أو غير المرئية.
