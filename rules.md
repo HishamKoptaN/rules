@@ -88,6 +88,7 @@ rules/
 - [[rules-non-production-mode]] — وجود `.agent-non-production` يعني عمل الوكيل بشكل طبيعي ودمج الفروع في dev دون PR.
 - [[rules-headless-service-access]] — الوصول البرمجي (MCP/API/CLI) لخدمات مثل Firebase وGoogle Console وShorebird بدل التصفح.
 - [[rules-git-status-report]] — في نهاية كل رد: استعراض الفروع المحلية والبعيدة وطلبات السحب المفتوحة.
+- [[rules-end-conversation-options]] — في نهاية المحادثة: خيارات مزامنة prod ← dev، دمج PRs، وتنظيف الفروع المدمجة محلياً وبعيداً.
 - [[rules-autonomy-first]] — يختار الوكيل أفضل خيار وينفّذ مباشرة دون عرض اختيارات أو انتظار موافقة.
 - [[rules-hitl-automation]] — أوتوميشنز تفاعلية: دورة جديدة لكل تشغيل، قائمة واحدة نشطة وانتظار الاختيار، ثم تنفيذ محمي بالكود.
 - [[rules-hitl-suggestion-prompt]] — الملف المشترك الذي يقرأه كل أوتوميشن: افحص المشروع واقترح تطويرات فنية ووظيفية ومنطقية.

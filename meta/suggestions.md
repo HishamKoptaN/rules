@@ -57,3 +57,7 @@ When an exception applies:
 - Lead with the smallest safe step and put the recommended option first.
 - Use Arabic labels when the user writes in Arabic; keep them short enough for mobile taps.
 - Describe the outcome, not the file list ("Fix duplicate signup user" rather than "Edit AuthController").
+
+## End-of-Conversation Options (always)
+At the end of every conversation, after the git status report, present one interactive multi-select list (`multiple: true`) with the applicable maintenance options: **Sync prod → dev** (only on explicit user selection; selection is the direct explicit command), **Merge open pull requests** (list PR numbers/links), **Clean already-merged branches locally and remotely** (excluding protected branches). Execute every selected option in one safe batch. See [[rules-end-conversation-options]].
+
