@@ -5,6 +5,9 @@ metadata:
   type: feedback
 ---
 
+## No Blocking Choices (takes precedence)
+Per [[rules-no-blocking-choices]]: agents MUST NOT pause periodically to show choices; pick the best recommended action, execute, finish everything, then present results for user accept/reject. The user isn't interrupted while asleep or busy. The interactive rules below apply **only** when an exception in [[rules-no-blocking-choices]] applies or the user explicitly requests options.
+
 ## Post-Task Suggestions Rule
 At the end of every completed task or response, you MUST provide 2 to 3 concise, highly relevant follow-up action suggestions for the next logical steps.
 
