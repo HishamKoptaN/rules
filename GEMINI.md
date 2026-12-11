@@ -55,6 +55,8 @@
 
 Each rule group lives in its own folder by specialty.
 
+> Rules classified by work phase (start / during / end): see `lifecycle.md`.
+
 ## `git/` — Version Control
 @[Git Workflow](git/git-workflow.md)
 @[Git Granularity & PR Size](git/rules-git-granularity.md)
