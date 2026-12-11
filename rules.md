@@ -9,6 +9,8 @@ metadata:
 
 لكل مجموعة قواعد مجلدها الخاص حسب الاختصاص. أضف أي قاعدة جديدة داخل المجلد المناسب، ولا تكسر بنية الصفحة المسطحة.
 
+> تصنيف القواعد حسب مرحلة العمل (بداية / أثناء العمل / النهاية): انظر `lifecycle.md`.
+
 ```
 rules/
 ├── GEMINI.md                  # نقطة الدخول (تُحمّل تلقائياً)
@@ -33,11 +35,8 @@ rules/
 - [[rules-commit-file-limit]] — سقف 5 ملفات معدّلة لكل commit، والتقسيم إلى commits متتالية عند التجاوز.
 - [[rules-git-granularity]] — حد 150 سطرًا للـ commit، و350–400 سطرًا للفرع/PR، والتقسيم التلقائي.
 - [[rules-lint-before-push]] — تشغيل `scripts/lint-rules.sh` والتحقق من نجاحه قبل دفع أي فرع.
-- [[rules-lint-before-push]] — تشغيل `scripts/lint-rules.sh` والتحقق من نجاحه قبل دفع أي فرع.
 - [[rules-merge-into-dev]] — دمج فرع المهمة في dev أولاً لتمر الاختبارات، ثم حذفه محلياً وعن بُعد بعد الدمج.
 - [[rules-no-secrets]] — منع تضمين مفاتيح API وكلمات المرور وملفات `.env` في أي commit.
-- [[rules-no-secrets]] — منع تضمين مفاتيح API وكلمات المرور وملفات `.env` في أي commit.
-- [[rules-pull-before-modify]] — قبل أي تعديل: سحب آخر نسخة من dev من origin لمنع التضارب، خاصة في worktrees المنفصلة.
 - [[rules-pull-before-modify]] — قبل أي تعديل: سحب آخر نسخة من dev من origin لمنع التضارب، خاصة في worktrees المنفصلة.
 - [[rules-pull-requests]] — طلبات السحب تُنشأ تلقائياً عند الدفع؛ لا خيار ولا إجراء محلي لها.
 - [[rules-sync-repo-before-after]] — قبل وبعد كل مهمة: مزامنة المستودع محلياً مع origin، والشجرة المنفصلة مع أحدث تحديث في dev.
@@ -83,19 +82,15 @@ rules/
 ## `meta/` — Agent Behavior
 - [[rules-autonomy-first]] — يختار الوكيل أفضل خيار وينفّذ مباشرة دون عرض اختيارات أو انتظار موافقة.
 - [[rules-change-summary]] — ملخص مختصر للتغييرات مع كل commit وربطه بالـ PR.
-- [[rules-change-summary]] — ملخص مختصر للتغييرات مع كل commit وربطه بالـ PR.
 - [[rules-end-conversation-options]] — في نهاية المحادثة: خيارات مزامنة prod ← dev، دمج PRs، وتنظيف الفروع المدمجة محلياً وبعيداً.
-- [[rules-git-status-report]] — في نهاية كل رد: استعراض الفروع المحلية والبعيدة وطلبات السحب المفتوحة.
 - [[rules-git-status-report]] — في نهاية كل رد/محادثة: حالة المستودع (الفروع المحلية والبعيدة) وعدد طلبات السحب المفتوحة.
 - [[rules-google-stitch-design]] — طلب تصاميل من Google Stitch عند الحاجة إلى تصميم؛ معظم المشاريع لدينا لديها مشروع Stitch باسم مطابق تقريبًا.
-- [[rules-google-stitch-design]] — طلب تصاميل من Google Stitch عند الحاجة إلى تصميم؛ معظم المشاريع لدينا لديها مشروع Stitch باسم مطابق تقريبًا.
-- [[rules-headless-service-access]] — الوصول البرمجي (MCP/API/CLI) لخدمات مثل Firebase وGoogle Console وShorebird بدل التصفح.
 - [[rules-headless-service-access]] — الوصول البرمجي (MCP/API/CLI) لخدمات مثل Firebase وGoogle Console وShorebird بدل التصفح.
 - [[rules-hitl-automation]] — أوتوميشنز تفاعلية: دورة جديدة لكل تشغيل، قائمة واحدة نشطة وانتظار الاختيار، ثم تنفيذ محمي بالكود.
 - [[rules-hitl-suggestion-prompt]] — الملف المشترك الذي يقرأه كل أوتوميشن: افحص المشروع واقترح تطويرات فنية ووظيفية ومنطقية.
+- [[rules-auto-session-title]] — مع كل طلب موضوعي جديد: يعيد الوكيل تسمية الجلسة تلقائيًا بعنوان قصير من آخر طلب، دون انتظار طلب المستخدم.
 - [[rules-min-test-coverage]] — قياس تغطية الاختبارات وحد أدنى 80% قبل إعلان اكتمال المهمة.
 - [[rules-no-blocking-choices]] — لا توقف لانتظار الاختيار؛ نفّذ الأفضل الموصى به، وعند الانتهاء مراجعتك للقبول أو الرفض.
-- [[rules-non-production-mode]] — وجود `.agent-non-production` يعني عمل الوكيل بشكل طبيعي ودمج الفروع في dev دون PR.
 - [[rules-non-production-mode]] — وجود `.agent-non-production` يعني عمل الوكيل بشكل طبيعي ودمج الفروع في dev دون PR.
 - [[rules-post-task-review]] — مراجعة المشروع بعد كل مهمة (flutter analyze) وإصلاح الأخطاء.
 - [[rules-prod-invisible]] — اعتبار `prod` غير مرئي لأي وكيل؛ لا دمج ولا دفع إلا بأمر مباشر وصريح من المستخدم، ولا تعديل ولا استعادة ولا ذكر.

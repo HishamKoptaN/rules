@@ -55,6 +55,8 @@
 
 Each rule group lives in its own folder by specialty.
 
+> Rules classified by work phase (start / during / end): see `lifecycle.md`.
+
 ## `git/` — Version Control
 @[Branch Cleanup Advanced](git/branch-cleanup/rules-branch-cleanup-advanced.md)
 @[Branch Cleanup](git/branch-cleanup/rules-branch-cleanup.md)
@@ -62,12 +64,9 @@ Each rule group lives in its own folder by specialty.
 @[Git Workflow](git/git-workflow.md)
 @[Merge Into Dev Rule](git/merge-flow/rules-merge-into-dev.md)
 @[Lint Before Push Rule](git/quality/rules-lint-before-push.md)
-@[Lint Before Push Rule](git/quality/rules-lint-before-push.md)
 @[Git Granularity & PR Size](git/rules-git-granularity.md)
 @[Pull Before Modify](git/rules-pull-before-modify.md)
-@[Pull Before Modify](git/rules-pull-before-modify.md)
 @[Pull Requests Auto-Created](git/rules-pull-requests.md)
-@[No Secrets Rule](git/security/rules-no-secrets.md)
 @[No Secrets Rule](git/security/rules-no-secrets.md)
 @[Sync Repo Before & After](git/sync/rules-sync-repo-before-after.md)
 @[Worktree Rules](git/worktrees/rules-worktrees.md)
@@ -119,7 +118,7 @@ Each rule group lives in its own folder by specialty.
 @[Headless Service Access Rule](meta/integrations/rules-headless-service-access.md)
 @[Task Planning Rule](meta/planning/rules-task-planning.md)
 @[End-of-Conversation Options Rule](meta/reporting/rules-end-conversation-options.md)
-@[Git Status Report Rule](meta/reporting/rules-git-status-report.md)
+@[Auto Session Title Rule](meta/sessions/rules-auto-session-title.md)
 @[Git Status Report Rule](meta/reporting/rules-git-status-report.md)
 @[UI Screenshot Report Rule](meta/reporting/rules-ui-screenshot-report.md)
 @[Post-Task Project Review](meta/rules-post-task-review.md)
