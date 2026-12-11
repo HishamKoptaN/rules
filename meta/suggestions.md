@@ -5,8 +5,11 @@ metadata:
   type: feedback
 ---
 
-## Standing Rule (always — قاعدة عامة دائمة)
-**ALWAYS present choices as a selectable list.** Whenever asking the user anything that offers choices, suggestions, next steps, or seeks approval/confirmation — any context, even a purely textual question — render it through the interactive question/choices tool as a clear list (never plain markdown bullets or free text only), `multiple: true` when more than one can be chosen, best/recommended option first marked "(موصى به)"/"(Recommended)", short concrete executable labels, Arabic labels when the user writes Arabic. Nothing executes until the user picks (and any required approval per the linked rules). Applies in every repository, every response, every time.
+## No Blocking Choices (takes precedence except explicit rule-based lists)
+Per [[rules-no-blocking-choices]]: agents MUST NOT pause during ordinary work to show choices; pick the best recommended action and continue. The end-of-conversation maintenance list required by [[rules-end-conversation-options]] is a specific exception: after the final report, show one interactive multi-select question and wait only for the user to select applicable maintenance actions. Other interactive choices apply only when an exception in [[rules-no-blocking-choices]] applies or the user explicitly requests options.
+
+## Standing Rule (for every requested or rule-required choice)
+**ALWAYS render choices as a selectable list** using the interactive question/choices tool (buttons), never plain Markdown or a textual `<question>` substitute. Set `multiple: true` when actions can be selected together. Put the recommended option first and mark it, use short concrete labels and Arabic labels when the user writes Arabic. Nothing runs before the required explicit selection/approval under the linked rules.
 
 ## Post-Task Suggestions Rule
 At the end of every completed task or response, you MUST provide 2 to 3 concise, highly relevant follow-up action suggestions for the next logical steps.
