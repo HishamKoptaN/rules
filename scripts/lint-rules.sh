@@ -47,6 +47,23 @@ for f in "${rule_files[@]}"; do
   grep -q "$base" GEMINI.md rules.md || { echo "ERROR: $f is not referenced in GEMINI.md or rules.md"; errors=1; }
 done
 
+# 6) Every @[Title](path) link in GEMINI.md must point to an existing file
+while IFS= read -r p; do
+  [ -n "$p" ] || continue
+  if [ ! -f "$p" ]; then
+    echo "ERROR: GEMINI.md link target missing: $p"
+    errors=1
+  fi
+done < <(grep -oE '@\[[^]]*\]\([^)]+\)' GEMINI.md | sed -E 's/^@\[[^]]*\]\(//; s/\)$//')
+
+# 7) Every rule file must be referenced in BOTH index files
+for f in "${rule_files[@]}"; do
+  base=$(basename "$f" .md)
+  name=$(grep -m1 '^name: *[^[:space:]]' "$f" | awk '{print $2}')
+  grep -q "](${f#./})" GEMINI.md || { echo "ERROR: $f is not referenced in GEMINI.md"; errors=1; }
+  { grep -q "\[\[${name}\]\]" rules.md || grep -q "\[\[${base}\]\]" rules.md; } || { echo "ERROR: $f is not referenced in rules.md"; errors=1; }
+done
+
 if [ "$errors" -eq 0 ]; then
   echo "== OK: all rules files are valid =="
 fi
