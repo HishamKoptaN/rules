@@ -66,6 +66,7 @@ rules/
 ## `packages/` — Stack & Dependencies
 - [[rules-packages]] — حزم الـ Baseline، حزمك الداخلية، dev dependencies، والحزم الممنوعة.
 - [[rules-packages-add-ons]] — dev dependencies، حزم الميزات، الحزم الممنوعة، وقواعد إضافة الحزم.
+- [[rules-backend-services]] — الخدمات الخلفية الحالية Firebase وSupabase؛ لا Laravel + MySQL لمشاريع جديدة.
 - [[rules-error-handler-package]] — استخدام `error_handler` كمكتبة git لكل معالجة أخطاء، دون كود مخصص داخل المشاريع.
 
 ## `projects/` — Project Topology

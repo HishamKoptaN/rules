@@ -94,6 +94,7 @@ Each rule group lives in its own folder by specialty.
 
 ## `packages/` — Stack & Dependencies
 @[Packages Add-Ons](packages/rules-packages-add-ons.md)
+@[Backend Services Rule](packages/rules-backend-services.md)
 @[Error Handler Package Rule](packages/rules-error-handler.md)
 
 ## `projects/` — Project Topology
