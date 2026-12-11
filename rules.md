@@ -93,6 +93,7 @@ rules/
 - [[rules-change-summary]] — ملخص مختصر للتغييرات مع كل commit وربطه بالـ PR.
 - [[rules-non-production-mode]] — وجود `.agent-non-production` يعني عمل الوكيل بشكل طبيعي ودمج الفروع في dev دون PR.
 - [[rules-headless-service-access]] — الوصول البرمجي (MCP/API/CLI) لخدمات مثل Firebase وGoogle Console وShorebird بدل التصفح.
+- [[rules-ui-screenshot-report]] — بعد أي تغيير مرئي: لقطة شاشة للجزء المنفَّذ وذكر الصورة داخل الرد.
 - [[rules-no-blocking-choices]] — لا توقف لانتظار الاختيار؛ نفّذ الأفضل الموصى به، وعند الانتهاء مراجعتك للقبول أو الرفض.
 - [[rules-git-status-report]] — في نهاية كل رد: استعراض الفروع المحلية والبعيدة وطلبات السحب المفتوحة.
 - [[rules-end-conversation-options]] — في نهاية المحادثة: خيارات مزامنة prod ← dev، دمج PRs، وتنظيف الفروع المدمجة محلياً وبعيداً.
