@@ -56,64 +56,59 @@
 Each rule group lives in its own folder by specialty.
 
 ## `git/` — Version Control
-@[Git Workflow](git/git-workflow.md)
-@[Git Granularity & PR Size](git/rules-git-granularity.md)
-@[Pull Requests Auto-Created](git/rules-pull-requests.md)
-@[Branch Cleanup](git/branch-cleanup/rules-branch-cleanup.md)
-@[Worktree Rules](git/worktrees/rules-worktrees.md)
 @[Branch Cleanup Advanced](git/branch-cleanup/rules-branch-cleanup-advanced.md)
 @[Pull Before Modify](git/rules-pull-before-modify.md)
 @[Sync Repo Before & After](git/sync/rules-sync-repo-before-after.md)
 @[No Secrets Rule](git/security/rules-no-secrets.md)
 @[Lint Before Push Rule](git/quality/rules-lint-before-push.md)
+@[Branch Cleanup](git/branch-cleanup/rules-branch-cleanup.md)
 @[Commit File Limit Rule](git/commit-limits/rules-commit-file-limit.md)
+@[Git Workflow](git/git-workflow.md)
 @[Merge Into Dev Rule](git/merge-flow/rules-merge-into-dev.md)
+@[Lint Before Push Rule](git/quality/rules-lint-before-push.md)
+@[Git Granularity & PR Size](git/rules-git-granularity.md)
+@[Pull Before Modify](git/rules-pull-before-modify.md)
+@[Pull Requests Auto-Created](git/rules-pull-requests.md)
+@[No Secrets Rule](git/security/rules-no-secrets.md)
+@[Worktree Rules](git/worktrees/rules-worktrees.md)
 
 ## `architecture/` — Structure & State
+@[Parallel Worktrees ADR](architecture/adr/0001-parallel-worktrees.md)
+@[Architecture Decision Records](architecture/adr/rules-adr.md)
 @[Architecture & Feature Conventions](architecture/architecture.md)
+@[Action Button Rules](architecture/rules-action-buttons.md)
 @[BLoC Rules](architecture/rules-bloc.md)
 @[File Structure Rules](architecture/rules-file-structure.md)
-@[Action Button Rules](architecture/rules-action-buttons.md)
-@[Architecture Decision Records](architecture/adr/rules-adr.md)
-@[Parallel Worktrees ADR](architecture/adr/0001-parallel-worktrees.md)
 
 ## `code-style/` — Language & Styling
-@[Dart Syntax Rules](code-style/rules-dart-syntax.md)
-@[Theme-Driven Styling Rules](code-style/rules-theming.md)
 @[Resource Cleanup Rule](code-style/resources/rules-resource-cleanup.md)
-@[Documentation Language Rule](code-style/rules-documentation-language.md)
+@[Dart Syntax Rules](code-style/rules-dart-syntax.md)
 @[Dead Code Cleanup Rules](code-style/rules-dead-code-cleanup.md)
+@[Documentation Language Rule](code-style/rules-documentation-language.md)
+@[Theme-Driven Styling Rules](code-style/rules-theming.md)
 
 ## `ui/` — Layout & Components
-@[Responsive Design Rules (Mobile-First)](ui/rules-responsive.md)
 @[Component Rules](ui/rules-components.md)
 @[No Web HTML/JS (Flutter-Dart Only)](ui/rules-no-web-html-js.md)
+@[Responsive Design Rules (Mobile-First)](ui/rules-responsive.md)
 
 ## `packages/` — Stack & Dependencies
-@[Stack Packages & pubspec Baseline](packages/rules-packages.md)
 @[Packages Add-Ons](packages/rules-packages-add-ons.md)
 @[Error Handler Package Rule](packages/rules-error-handler.md)
 
 ## `projects/` — Project Topology
 @[Project Topology Rules](projects/rules-project-topology.md)
 @[Repository Split Rule](projects/rules-repository-split.md)
+@[Stack Packages & pubspec Baseline](packages/rules-packages.md)
+@[Multi-Platform CI Rule](projects/rules-multi-platform-ci.md)
 
 ## `laravel/` — Laravel Projects
 @[Laravel Feature Structure](laravel/rules-feature-structure.md)
-@[Laravel Naming Rules](laravel/rules-naming.md)
 @[Laravel Lint & Verification Rules](laravel/rules-lint-and-verification.md)
+@[Laravel Naming Rules](laravel/rules-naming.md)
 
 ## `meta/` — Agent Behavior
-@[Suggestions & Approval Flow (multi-select + batch execute)](meta/suggestions.md)
-@[Rate Limits & Auto-Retry](meta/rules-rate-limits.md)
-@[Post-Task Project Review](meta/rules-post-task-review.md)
-@[Prod Branch Invisible](meta/rules-prod-invisible.md)
-@[Testing Environment Rule](meta/testing/rules-testing-environments.md)
-@[Minimum Test Coverage Rule](meta/testing/rules-min-test-coverage.md)
-@[Test All Parts Rule](meta/testing/rules-test-all-parts.md)
-@[Task Planning Rule](meta/planning/rules-task-planning.md)
 @[Google Stitch Design Rule](meta/design/rules-google-stitch-design.md)
-@[Change Summary Rule](meta/summary/rules-change-summary.md)
 @[Non-Production Mode Rule](meta/flags/rules-non-production-mode.md)
 @[Headless Service Access Rule](meta/integrations/rules-headless-service-access.md)
 @[Git Status Report Rule](meta/reporting/rules-git-status-report.md)
@@ -121,3 +116,12 @@ Each rule group lives in its own folder by specialty.
 @[Autonomy First Rule](meta/autonomy/rules-autonomy-first.md)
 @[HITL Automation Rule](meta/automation/rules-hitl-automation.md)
 @[HITL Suggestion Prompt](meta/automation/prompts/hitl-suggestion-prompt.md)
+@[Task Planning Rule](meta/planning/rules-task-planning.md)
+@[Post-Task Project Review](meta/rules-post-task-review.md)
+@[Prod Branch Invisible](meta/rules-prod-invisible.md)
+@[Rate Limits & Auto-Retry](meta/rules-rate-limits.md)
+@[Suggestions & Approval Flow (multi-select + batch execute)](meta/suggestions.md)
+@[Change Summary Rule](meta/summary/rules-change-summary.md)
+@[Minimum Test Coverage Rule](meta/testing/rules-min-test-coverage.md)
+@[Test All Parts Rule](meta/testing/rules-test-all-parts.md)
+@[Testing Environment Rule](meta/testing/rules-testing-environments.md)
