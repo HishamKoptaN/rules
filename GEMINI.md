@@ -111,6 +111,7 @@ Each rule group lives in its own folder by specialty.
 @[Google Stitch Design Rule](meta/design/rules-google-stitch-design.md)
 @[Non-Production Mode Rule](meta/flags/rules-non-production-mode.md)
 @[Headless Service Access Rule](meta/integrations/rules-headless-service-access.md)
+@[No Blocking Choices Rule](meta/autonomy/rules-no-blocking-choices.md)
 @[Git Status Report Rule](meta/reporting/rules-git-status-report.md)
 @[End-of-Conversation Options Rule](meta/reporting/rules-end-conversation-options.md)
 @[Autonomy First Rule](meta/autonomy/rules-autonomy-first.md)
