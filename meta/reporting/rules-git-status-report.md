@@ -23,7 +23,7 @@ metadata:
 
 ## طريقة الحساب
 - **مزامنة prod ← dev:** `git rev-list --count origin/prod..origin/dev` (عدد الـ commits التي يسبق بها `dev`). عند التحقق من تقدّم معاكس: `git rev-list --count origin/dev..origin/prod`.
-- **الفروع البعيدة غير المدمجة:** لكل فرع في `git for-each-ref refs/remotes/origin` (باستثناء `origin/HEAD` و`origin/main` و`origin/dev` و`origin/prod`): يُعد غير مدمج إذا لم يكن سلفاً لأي من `origin/dev` أو `origin/prod` (`git merge-base --is-ancestor`).
+- **الفروع البعيدة غير المدمجة:** لكل فرع في `git for-each-ref refs/remotes/origin` (باستثناء `origin` و`origin/HEAD` والفروع المحمية `origin/main` و`origin/dev` و`origin/prod`): يُعد غير مدمج إذا لم يكن سلفاً لأي من `origin/dev` أو `origin/prod` (`git merge-base --is-ancestor`).
 - **الفروع المحلية غير المدمجة:** نفس المنطق على `refs/heads` باستثناء الفروع المحمية `main` و`dev` و`prod`.
 - **طلبات السحب:** `gh pr list --state open` (العدد + الأرقام/الروابط).
 
