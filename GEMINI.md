@@ -119,6 +119,7 @@ Each rule group lives in its own folder by specialty.
 @[Autonomy First Rule](meta/autonomy/rules-autonomy-first.md)
 @[HITL Automation Rule](meta/automation/rules-hitl-automation.md)
 @[HITL Suggestion Prompt](meta/automation/prompts/hitl-suggestion-prompt.md)
+@[Git Status Report Rule](meta/reporting/rules-git-status-report.md)
 @[Task Planning Rule](meta/planning/rules-task-planning.md)
 @[Post-Task Project Review](meta/rules-post-task-review.md)
 @[Prod Branch Invisible](meta/rules-prod-invisible.md)
