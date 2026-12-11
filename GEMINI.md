@@ -57,19 +57,19 @@ Each rule group lives in its own folder by specialty.
 
 ## `git/` — Version Control
 @[Branch Cleanup Advanced](git/branch-cleanup/rules-branch-cleanup-advanced.md)
-@[Pull Before Modify](git/rules-pull-before-modify.md)
-@[Sync Repo Before & After](git/sync/rules-sync-repo-before-after.md)
-@[No Secrets Rule](git/security/rules-no-secrets.md)
-@[Lint Before Push Rule](git/quality/rules-lint-before-push.md)
 @[Branch Cleanup](git/branch-cleanup/rules-branch-cleanup.md)
 @[Commit File Limit Rule](git/commit-limits/rules-commit-file-limit.md)
 @[Git Workflow](git/git-workflow.md)
 @[Merge Into Dev Rule](git/merge-flow/rules-merge-into-dev.md)
 @[Lint Before Push Rule](git/quality/rules-lint-before-push.md)
+@[Lint Before Push Rule](git/quality/rules-lint-before-push.md)
 @[Git Granularity & PR Size](git/rules-git-granularity.md)
+@[Pull Before Modify](git/rules-pull-before-modify.md)
 @[Pull Before Modify](git/rules-pull-before-modify.md)
 @[Pull Requests Auto-Created](git/rules-pull-requests.md)
 @[No Secrets Rule](git/security/rules-no-secrets.md)
+@[No Secrets Rule](git/security/rules-no-secrets.md)
+@[Sync Repo Before & After](git/sync/rules-sync-repo-before-after.md)
 @[Worktree Rules](git/worktrees/rules-worktrees.md)
 
 ## `architecture/` — Structure & State
@@ -93,15 +93,16 @@ Each rule group lives in its own folder by specialty.
 @[Responsive Design Rules (Mobile-First)](ui/rules-responsive.md)
 
 ## `packages/` — Stack & Dependencies
-@[Packages Add-Ons](packages/rules-packages-add-ons.md)
 @[Backend Services Rule](packages/rules-backend-services.md)
 @[Error Handler Package Rule](packages/rules-error-handler.md)
+@[Packages Add-Ons](packages/rules-packages-add-ons.md)
 
 ## `projects/` — Project Topology
+@[Stack Packages & pubspec Baseline](packages/rules-packages.md)
+@[rules-hosting-retention](projects/rules-hosting-retention.md)
+@[Multi-Platform CI Rule](projects/rules-multi-platform-ci.md)
 @[Project Topology Rules](projects/rules-project-topology.md)
 @[Repository Split Rule](projects/rules-repository-split.md)
-@[Stack Packages & pubspec Baseline](packages/rules-packages.md)
-@[Multi-Platform CI Rule](projects/rules-multi-platform-ci.md)
 
 ## `laravel/` — Laravel Projects
 @[Laravel Feature Structure](laravel/rules-feature-structure.md)
@@ -109,18 +110,18 @@ Each rule group lives in its own folder by specialty.
 @[Laravel Naming Rules](laravel/rules-naming.md)
 
 ## `meta/` — Agent Behavior
+@[HITL Suggestion Prompt](meta/automation/prompts/hitl-suggestion-prompt.md)
+@[HITL Automation Rule](meta/automation/rules-hitl-automation.md)
+@[Autonomy First Rule](meta/autonomy/rules-autonomy-first.md)
+@[No Blocking Choices Rule](meta/autonomy/rules-no-blocking-choices.md)
 @[Google Stitch Design Rule](meta/design/rules-google-stitch-design.md)
 @[Non-Production Mode Rule](meta/flags/rules-non-production-mode.md)
 @[Headless Service Access Rule](meta/integrations/rules-headless-service-access.md)
-@[UI Screenshot Report Rule](meta/reporting/rules-ui-screenshot-report.md)
-@[No Blocking Choices Rule](meta/autonomy/rules-no-blocking-choices.md)
-@[Git Status Report Rule](meta/reporting/rules-git-status-report.md)
-@[End-of-Conversation Options Rule](meta/reporting/rules-end-conversation-options.md)
-@[Autonomy First Rule](meta/autonomy/rules-autonomy-first.md)
-@[HITL Automation Rule](meta/automation/rules-hitl-automation.md)
-@[HITL Suggestion Prompt](meta/automation/prompts/hitl-suggestion-prompt.md)
-@[Git Status Report Rule](meta/reporting/rules-git-status-report.md)
 @[Task Planning Rule](meta/planning/rules-task-planning.md)
+@[End-of-Conversation Options Rule](meta/reporting/rules-end-conversation-options.md)
+@[Git Status Report Rule](meta/reporting/rules-git-status-report.md)
+@[Git Status Report Rule](meta/reporting/rules-git-status-report.md)
+@[UI Screenshot Report Rule](meta/reporting/rules-ui-screenshot-report.md)
 @[Post-Task Project Review](meta/rules-post-task-review.md)
 @[Prod Branch Invisible](meta/rules-prod-invisible.md)
 @[Rate Limits & Auto-Retry](meta/rules-rate-limits.md)
