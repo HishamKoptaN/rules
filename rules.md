@@ -30,6 +30,10 @@ rules/
 - [[git-workflow]] — فرع مستقل لكل مهمة: إنشاء، دفع، عودة إلى الفرع الأساسي.
 - [[rules-branch-cleanup]] — حذف الفروع المحلية التي أصبحت `[gone]` أو مدمجة في الفرع الأساس، مع منع نهائي لحذف `dev` و`prod`.
 - [[rules-branch-cleanup-advanced]] — خطوات متقدمة: حذف الفروع المدمجة، الـ alias للتنظيف، والهووكات التلقائية.
+- [[rules-pull-before-modify]] — قبل أي تعديل: سحب آخر نسخة من dev من origin لمنع التضارب، خاصة في worktrees المنفصلة.
+- [[rules-sync-repo-before-after]] — قبل وبعد كل مهمة: مزامنة المستودع محلياً مع origin، والشجرة المنفصلة مع أحدث تحديث في dev.
+- [[rules-no-secrets]] — منع تضمين مفاتيح API وكلمات المرور وملفات `.env` في أي commit.
+- [[rules-lint-before-push]] — تشغيل `scripts/lint-rules.sh` والتحقق من نجاحه قبل دفع أي فرع.
 - [[rules-commit-file-limit]] — سقف 5 ملفات معدّلة لكل commit، والتقسيم إلى commits متتالية عند التجاوز.
 - [[rules-git-granularity]] — حد 150 سطرًا للـ commit، و350–400 سطرًا للفرع/PR، والتقسيم التلقائي.
 - [[rules-lint-before-push]] — تشغيل `scripts/lint-rules.sh` والتحقق من نجاحه قبل دفع أي فرع.
@@ -62,9 +66,11 @@ rules/
 ## `packages/` — Stack & Dependencies
 - [[rules-packages]] — حزم الـ Baseline، حزمك الداخلية، dev dependencies، والحزم الممنوعة.
 - [[rules-packages-add-ons]] — dev dependencies، حزم الميزات، الحزم الممنوعة، وقواعد إضافة الحزم.
+- [[rules-error-handler-package]] — استخدام `error_handler` كمكتبة git لكل معالجة أخطاء، دون كود مخصص داخل المشاريع.
 
 ## `projects/` — Project Topology
 - [[rules-project-topology]] — طوبولوجيا المشاريع: الاستضافة والبيئات والروابط ومخطط الـ manifest الذي يتبعه الوكلاء.
+- [[rules-repository-split]] — كل منتج مقسّم إلى مستودعات منفصلة (client/dashboard/api/docs) بأسماء `<product>_<part>`.
 - [[rules-multi-platform-ci]] — كل المنصات (Web/Android/iPhone)، وFirebase dev/prod، وبناء CI/CD عبر `ci_cd_pipeline`.
 
 ## `laravel/` — Laravel Projects
@@ -82,6 +88,15 @@ rules/
 - [[rules-prod-invisible]] — اعتبار `prod` غير مرئي لأي وكيل؛ لا دمج ولا دفع إلا بأمر مباشر وصريح من المستخدم، ولا تعديل ولا استعادة ولا ذكر.
 - [[rules-rate-limits]] — التعامل التلقائي مع حدود المعدل (Rate Limits) وأخطاء 429.
 - [[rules-task-planning]] — بدء المهمة بخطة مكونة من 2–4 خطوات ذرية، مع تأكيد المستخدم قبل التنفيذ.
+- [[rules-google-stitch-design]] — طلب تصاميل من Google Stitch عند الحاجة إلى تصميم؛ معظم المشاريع لدينا لديها مشروع Stitch باسم مطابق تقريبًا.
+- [[rules-change-summary]] — ملخص مختصر للتغييرات مع كل commit وربطه بالـ PR.
+- [[rules-non-production-mode]] — وجود `.agent-non-production` يعني عمل الوكيل بشكل طبيعي ودمج الفروع في dev دون PR.
+- [[rules-headless-service-access]] — الوصول البرمجي (MCP/API/CLI) لخدمات مثل Firebase وGoogle Console وShorebird بدل التصفح.
+- [[rules-git-status-report]] — في نهاية كل رد: استعراض الفروع المحلية والبعيدة وطلبات السحب المفتوحة.
+- [[rules-end-conversation-options]] — في نهاية المحادثة: خيارات مزامنة prod ← dev، دمج PRs، وتنظيف الفروع المدمجة محلياً وبعيداً.
+- [[rules-autonomy-first]] — يختار الوكيل أفضل خيار وينفّذ مباشرة دون عرض اختيارات أو انتظار موافقة.
+- [[rules-hitl-automation]] — أوتوميشنز تفاعلية: دورة جديدة لكل تشغيل، قائمة واحدة نشطة وانتظار الاختيار، ثم تنفيذ محمي بالكود.
+- [[rules-hitl-suggestion-prompt]] — الملف المشترك الذي يقرأه كل أوتوميشن: افحص المشروع واقترح تطويرات فنية ووظيفية ومنطقية.
 - [[rules-test-all-parts]] — إضافة اختبارات منطقية (unit، bloc، repository، widget، integration) لجميع أجزاء المشروع وطبقاته.
 - [[rules-testing-environments]] — كل الاختبارات والتجارب على بيئة `dev` فقط، ومنع أي اختبار على بيئة الإنتاج.
 - [[suggestions]] — اقتراحات تفاعلية متعددة الاختيار (`multiple: true`): تُنفَّذ كل الخيارات المختارة معاً بعد الموافقة، واقتراحات ما قبل التنفيذ تُختار ثم يُوافق عليها قبل التنفيذ.

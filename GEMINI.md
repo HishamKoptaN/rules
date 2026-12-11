@@ -57,6 +57,10 @@ Each rule group lives in its own folder by specialty.
 
 ## `git/` — Version Control
 @[Branch Cleanup Advanced](git/branch-cleanup/rules-branch-cleanup-advanced.md)
+@[Pull Before Modify](git/rules-pull-before-modify.md)
+@[Sync Repo Before & After](git/sync/rules-sync-repo-before-after.md)
+@[No Secrets Rule](git/security/rules-no-secrets.md)
+@[Lint Before Push Rule](git/quality/rules-lint-before-push.md)
 @[Branch Cleanup](git/branch-cleanup/rules-branch-cleanup.md)
 @[Commit File Limit Rule](git/commit-limits/rules-commit-file-limit.md)
 @[Git Workflow](git/git-workflow.md)
@@ -90,10 +94,12 @@ Each rule group lives in its own folder by specialty.
 
 ## `packages/` — Stack & Dependencies
 @[Packages Add-Ons](packages/rules-packages-add-ons.md)
-@[Stack Packages & pubspec Baseline](packages/rules-packages.md)
+@[Error Handler Package Rule](packages/rules-error-handler.md)
 
 ## `projects/` — Project Topology
 @[Project Topology Rules](projects/rules-project-topology.md)
+@[Repository Split Rule](projects/rules-repository-split.md)
+@[Stack Packages & pubspec Baseline](packages/rules-packages.md)
 @[Multi-Platform CI Rule](projects/rules-multi-platform-ci.md)
 
 ## `laravel/` — Laravel Projects
@@ -105,6 +111,11 @@ Each rule group lives in its own folder by specialty.
 @[Google Stitch Design Rule](meta/design/rules-google-stitch-design.md)
 @[Non-Production Mode Rule](meta/flags/rules-non-production-mode.md)
 @[Headless Service Access Rule](meta/integrations/rules-headless-service-access.md)
+@[Git Status Report Rule](meta/reporting/rules-git-status-report.md)
+@[End-of-Conversation Options Rule](meta/reporting/rules-end-conversation-options.md)
+@[Autonomy First Rule](meta/autonomy/rules-autonomy-first.md)
+@[HITL Automation Rule](meta/automation/rules-hitl-automation.md)
+@[HITL Suggestion Prompt](meta/automation/prompts/hitl-suggestion-prompt.md)
 @[Task Planning Rule](meta/planning/rules-task-planning.md)
 @[Post-Task Project Review](meta/rules-post-task-review.md)
 @[Prod Branch Invisible](meta/rules-prod-invisible.md)
