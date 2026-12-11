@@ -65,6 +65,7 @@ rules/
 
 ## `projects/` — Project Topology
 - [[rules-project-topology]] — طوبولوجيا المشاريع: الاستضافة والبيئات والروابط ومخطط الـ manifest الذي يتبعه الوكلاء.
+- [[rules-multi-platform-ci]] — كل المنصات (Web/Android/iPhone)، وFirebase dev/prod، وبناء CI/CD عبر `ci_cd_pipeline`.
 
 ## `laravel/` — Laravel Projects
 - [[rules-feature-structure]] — بنية Features/Modules بطبقات Domain/Data/Present بدل البنية الافتراضية.
