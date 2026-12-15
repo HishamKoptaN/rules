@@ -1,10 +1,21 @@
 {
   "roots": [
     "C:\\codig\\abujena_dawajen",
-    "C:\\codig\\elzefir\\elzefir",
-    "C:\\codig\\elzefir\\elzefir_dash",
+    "C:\\codig\\elzefir",
     "C:\\codig\\rules"
   ],
+  "reposByRoot": {
+    "C:\\codig\\abujena_dawajen": [
+      "HishamKoptaN/elnada"
+    ],
+    "C:\\codig\\elzefir": [
+      "HishamKoptaN/elzefir",
+      "HishamKoptaN/elzefir_dash"
+    ],
+    "C:\\codig\\rules": [
+      "HishamKoptaN/rules"
+    ]
+  },
   "devBranch": "dev",
-  "notes": "قائمة المستودعات التي تفحصها الأوتوميشنز الساعية. عدّل هذه القائمة فقط لتغيير نطاق العمل؛ التسميات والقواعد في الملفات المرجعية."
+  "notes": "وحدة النطاق هي مساحة العمل (folder) لا المستودع. كل مساحة عمل لها أوتوميشن واحد، وتضم كل المستودعات التابعة لها في reposByRoot."
 }
