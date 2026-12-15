@@ -1,0 +1,31 @@
+{
+  "roots": [
+    "C:\\codig\\abujena_dawajen",
+    "C:\\codig\\elzefir",
+    "C:\\codig\\rules"
+  ],
+  "reposByRoot": {
+    "C:\\codig\\abujena_dawajen": [
+      "HishamKoptaN/elnada"
+    ],
+    "C:\\codig\\elzefir": [
+      "HishamKoptaN/elzefir",
+      "HishamKoptaN/elzefir_dash"
+    ],
+    "C:\\codig\\rules": [
+      "HishamKoptaN/rules"
+    ]
+  },
+  "namesByRoot": {
+    "C:\\codig\\abujena_dawajen": "abujena",
+    "C:\\codig\\elzefir": "elzefir",
+    "C:\\codig\\rules": "rules"
+  },
+  "automationIdByRoot": {
+    "C:\\codig\\abujena_dawajen": "aut_277b9e665001bnadoWbmMuWs22",
+    "C:\\codig\\elzefir": "aut_27788ac3c00105QwW6wvWLXL1C",
+    "C:\\codig\\rules": "aut_27780c5d600122aropfJ407jXg"
+  },
+  "devBranch": "dev",
+  "notes": "اسم منتج abujena بينما المسار والـ remote ما زالا باسم elnada لحين إتمام rename على GitHub. معرّفات الأوتوميشنات في automationIdByRoot هي المصدر المعتمد لتغطية كل مساحة عمل؛ لا تُستنتج التغطية من automation.list لأنها محصورة في مشروع الجلسة الحالية."
+}
