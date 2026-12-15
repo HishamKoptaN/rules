@@ -111,6 +111,7 @@ Each rule group lives in its own folder by specialty.
 ## `meta/` — Agent Behavior
 @[HITL Suggestion Prompt](meta/automation/prompts/hitl-suggestion-prompt.md)
 @[HITL Automation Rule](meta/automation/rules-hitl-automation.md)
+@[Automation Coverage Rule](meta/automation/rules-automation-coverage.md)
 @[Autonomy First Rule](meta/autonomy/rules-autonomy-first.md)
 @[No Blocking Choices Rule](meta/autonomy/rules-no-blocking-choices.md)
 @[Google Stitch Design Rule](meta/design/rules-google-stitch-design.md)

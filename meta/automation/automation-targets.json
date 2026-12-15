@@ -1,0 +1,10 @@
+{
+  "roots": [
+    "C:\\codig\\abujena_dawajen",
+    "C:\\codig\\elzefir\\elzefir",
+    "C:\\codig\\elzefir\\elzefir_dash",
+    "C:\\codig\\rules"
+  ],
+  "devBranch": "dev",
+  "notes": "قائمة المستودعات التي تفحصها الأوتوميشنز الساعية. عدّل هذه القائمة فقط لتغيير نطاق العمل؛ التسميات والقواعد في الملفات المرجعية."
+}
