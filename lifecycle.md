@@ -25,7 +25,7 @@
 - [[rules-error-handler-package]] — معالجة الأخطاء عبر الحزمة.
 - [[rules-feature-structure]] / [[rules-laravel-naming]] / [[rules-laravel-lint]] — مشاريع Laravel.
 - [[rules-test-all-parts]] / [[rules-min-test-coverage]] — الاختبارات أثناء البناء.
-- [[rules-headless-service-access]] / [[rules-hitl-automation]] / [[rules-hitl-suggestion-prompt]] — الوصول للخدمات والأتمتة.
+- [[rules-headless-service-access]] / [[rules-hitl-automation]] / [[rules-hitl-suggestion-prompt]] / [[rules-automation-coverage]] — الوصول للخدمات والأتمتة، والتأكد أن لكل مشروع أوتوميشن.
 - [[rules-git-granularity]] / [[rules-commit-file-limit]] / [[rules-lint-before-push]] / [[rules-no-secrets]] — الالتزامات الصغيرة المتحققة.
 - [[rules-change-summary]] — ملخص التغييرات مع كل commit.
 
