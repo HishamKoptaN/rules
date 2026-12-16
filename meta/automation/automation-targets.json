@@ -2,15 +2,20 @@
   "roots": [
     "C:\\codig\\abu-saree",
     "C:\\codig\\abujena_dawajen",
+    "C:\\codig\\ads",
     "C:\\codig\\elzefir",
     "C:\\codig\\fakhama-alayat",
     "C:\\codig\\greensouq",
+    "C:\\codig\\hisham_zakaria",
     "C:\\codig\\rules"
   ],
   "reposByRoot": {
     "C:\\codig\\abu-saree": [],
     "C:\\codig\\abujena_dawajen": [
       "HishamKoptaN/elnada"
+    ],
+    "C:\\codig\\ads": [
+      "HishamKoptaN/ads"
     ],
     "C:\\codig\\elzefir": [
       "HishamKoptaN/elzefir",
@@ -21,6 +26,9 @@
       "HishamKoptaN/green-souq",
       "HishamKoptaN/greensoouq_dash"
     ],
+    "C:\\codig\\hisham_zakaria": [
+      "HishamKoptaN/portfolio"
+    ],
     "C:\\codig\\rules": [
       "HishamKoptaN/rules"
     ]
@@ -28,9 +36,11 @@
   "namesByRoot": {
     "C:\\codig\\abu-saree": "abu-saree",
     "C:\\codig\\abujena_dawajen": "abujena",
+    "C:\\codig\\ads": "ads",
     "C:\\codig\\elzefir": "elzefir",
     "C:\\codig\\fakhama-alayat": "fakhama-alayat",
     "C:\\codig\\greensouq": "greensouq",
+    "C:\\codig\\hisham_zakaria": "hisham_zakaria",
     "C:\\codig\\rules": "rules"
   },
   "automationIdByRoot": {
