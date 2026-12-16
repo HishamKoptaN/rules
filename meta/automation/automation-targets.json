@@ -2,6 +2,7 @@
   "roots": [
     "C:\\codig\\abu-saree",
     "C:\\codig\\abujena_dawajen",
+    "C:\\codig\\ads",
     "C:\\codig\\elzefir",
     "C:\\codig\\fakhama-alayat",
     "C:\\codig\\greensouq",
@@ -12,11 +13,16 @@
     "C:\\codig\\abujena_dawajen": [
       "HishamKoptaN/elnada"
     ],
+    "C:\\codig\\ads": [
+      "HishamKoptaN/ads"
+    ],
     "C:\\codig\\elzefir": [
       "HishamKoptaN/elzefir",
       "HishamKoptaN/elzefir_dash"
     ],
-    "C:\\codig\\fakhama-alayat": [],
+    "C:\\codig\\fakhama-alayat": [
+      "HishamKoptaN/fakhama-alayat"
+    ],
     "C:\\codig\\greensouq": [
       "HishamKoptaN/green-souq",
       "HishamKoptaN/greensoouq_dash"
@@ -28,19 +34,56 @@
   "namesByRoot": {
     "C:\\codig\\abu-saree": "abu-saree",
     "C:\\codig\\abujena_dawajen": "abujena",
+    "C:\\codig\\ads": "ads",
     "C:\\codig\\elzefir": "elzefir",
     "C:\\codig\\fakhama-alayat": "fakhama-alayat",
     "C:\\codig\\greensouq": "greensouq",
     "C:\\codig\\rules": "rules"
   },
   "automationIdByRoot": {
-    "C:\\codig\\abu-saree": "aut_2780c12120015ecXaXZrKZCkNi",
-    "C:\\codig\\abujena_dawajen": "aut_277b9e665001bnadoWbmMuWs22",
-    "C:\\codig\\elzefir": "aut_27a7db78b001S6kGR4sTjVFNsu",
-    "C:\\codig\\fakhama-alayat": "aut_27ab63360001rbER2vnRUF58hp",
-    "C:\\codig\\greensouq": "aut_27ab9493c001QYwrF7kqKogkb5",
-    "C:\\codig\\rules": "aut_27a8b4224001H0XNtw9oYg79aQ"
+    "C:\\codig\\abu-saree": "aut_27d276408001Q4KvRKPtcmy3gt",
+    "C:\\codig\\abujena_dawajen": "aut_27d277015001G5m5tYTwFwrMXQ",
+    "C:\\codig\\ads": "aut_27d31dbcb001e4Eabw7dBrVzWm",
+    "C:\\codig\\elzefir": "aut_27d27764c00178DYu7xth6UfYg",
+    "C:\\codig\\fakhama-alayat": "aut_27d276995001n7UX8cG27occZ1",
+    "C:\\codig\\greensouq": "aut_27d277c39001DKX0GI0J7yg2DG",
+    "C:\\codig\\rules": "aut_27d2753fd001FiOIIX4HbXKnbz"
+  },
+  "checkAutomationIdByRoot": {
+    "C:\\codig\\abu-saree": "aut_27d216e290017XBss2R2JEwgLn",
+    "C:\\codig\\abujena_dawajen": "aut_27d216f0b001ypRaNVCRD6Uj7m",
+    "C:\\codig\\ads": "aut_27d31dbd0001ynbsJUNas1TVei",
+    "C:\\codig\\elzefir": "aut_27d216f9e001SCfW2n3AU0gppD",
+    "C:\\codig\\fakhama-alayat": "aut_27d216ed20018AVLKvoBqDgHac",
+    "C:\\codig\\greensouq": "aut_27d2170330010Xw21hacPjLX1s",
+    "C:\\codig\\rules": "aut_27d1f88050015IUajx3TUYL8rC"
+  },
+  "hostSessionByRoot": {
+    "C:\\codig\\abu-saree": {
+      "shellHost": "ses_d82df58f3ffecDhi0X7XuP8nVt",
+      "promptHost": "ses_d82d8ab81ffeKBw6b2KO53Pa6B"
+    },
+    "C:\\codig\\abujena_dawajen": {
+      "shellHost": "ses_d82df570cffeHASSCgHL7bJG0h",
+      "promptHost": "ses_d82d89662ffejzBGe0qut6HrhQ"
+    },
+    "C:\\codig\\elzefir": {
+      "shellHost": "ses_d82df5240ffeRANjj5xPTUqpnA",
+      "promptHost": "ses_d82d88fdbffeWNOoG3RYIryMKS"
+    },
+    "C:\\codig\\fakhama-alayat": {
+      "shellHost": "ses_d82df572bffe86F1GoNTFXoXxd",
+      "promptHost": "ses_d82d89bcdffeTTE2geP4Cp5JdJ"
+    },
+    "C:\\codig\\greensouq": {
+      "shellHost": "ses_d82df51a4ffefFnb91BCXHVOhs",
+      "promptHost": "ses_d82d889adffetcmYr9g11VOwee"
+    },
+    "C:\\codig\\rules": {
+      "shellHost": "ses_d82e15331ffe2zBXs4e192IB04",
+      "promptHost": "ses_d82dbbe4affeEjWMVVumBlc8bk"
+    }
   },
   "devBranch": "dev",
-  "notes": "اسم منتج abujena بينما المسار والـ remote ما زالا باسم elnada لحين إتمام rename على GitHub. مستودع green_souq_api مستبعد نهائيًا من مساحة greensouq: لا يُسحب ولا يُفحص. مساحتا abu-saree وfakhama-alayat نائبتان حاليًا بلا مستودعات git؛ تُكتشف مستودعاتهما وتُسجّل في reposByRoot عند إضافتها. معرّفات الأوتوميشنات في automationIdByRoot هي المصدر المعتمد لتغطية كل مساحة عمل؛ لا تُستنتج التغطية من automation.list لأنها محصورة في مشروع الجلسة الحالية."
+  "notes": "أُعيدت هيكلة الأوتوميشنات في 2026-12-16: لكل مساحة عمل أوتوميشنان — فحص حتمي shell بـ cron عند الدقائق 05/15/25/35/45/55 (rules/abu-saree/fakhama-alayat/abujena/elzefir/greensouq) يشغّل git fetch+status وGitHub Actions وflutter analyze عند وجود pubspec، وأوتوميشن اقتراحات prompt بعدها بثلاث دقائق يفتح جلسة فرعية جديدة (subagent general) في كل تشغيل ولا يرتبط بجلسة ثابتة. automationIdByRoot يشير إلى أوتوميشن الاقتراحات الأساسي، وcheckAutomationIdByRoot إلى الفحص الحتمي. جلسات المضيف في hostSessionByRoot دائمة بطبيعة المنصة (Shell والهدف الفرعي يحتاجان جلسة أم)؛ لا تُحذف ولا تُنقل لأن حذفها يوقف الأوتوميشنات المرتبطة بها فوراً. مساحة ads مسجّلة في هذا السجل بمستودع HishamKoptaN/ads وأوتوميشنيها (ساعي الاقتراحات والفحص الحتمي)؛ أُنشئا أثناء العمل في مساحة fakhama-alayat ونُقلت إشارتهما هنا، ولا توجد لها جلسات مضيف مخصصة في hostSessionByRoot بعد. اسم منتج abujena بينما المسار والـ remote ما زالا باسم elnada لحين إتمام rename على GitHub. مستودع green_souq_api مستبعد نهائيًا من مساحة greensouq: لا يُسحب ولا يُفحص. معرّفات هذا الملف هي المصدر المعتمد للتغطية؛ لا تُستنتج التغطية من automation.list لأنها محصورة في مشروع الجلسة الحالية."
 }
