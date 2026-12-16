@@ -121,6 +121,7 @@ Each rule group lives in its own folder by specialty.
 @[End-of-Conversation Options Rule](meta/reporting/rules-end-conversation-options.md)
 @[Auto Session Title Rule](meta/sessions/rules-auto-session-title.md)
 @[Git Status Report Rule](meta/reporting/rules-git-status-report.md)
+@[Arabic Response Formatting Rule](meta/reporting/rules-arabic-response-formatting.md)
 @[UI Screenshot Report Rule](meta/reporting/rules-ui-screenshot-report.md)
 @[Post-Task Project Review](meta/rules-post-task-review.md)
 @[Prod Branch Invisible](meta/rules-prod-invisible.md)

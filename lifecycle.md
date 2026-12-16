@@ -36,6 +36,7 @@
 - [[rules-dead-code-cleanup]] / [[rules-resource-cleanup]] — تنظيف الكود والموارد.
 - [[rules-change-summary]] — الملخص النهائي وربطه بالـ PR.
 - [[rules-git-status-report]] — جدول حالة المستودع الختامي.
+- [[rules-arabic-response-formatting]] — تنسيق الردود العربية بلا خلط اتجاهات.
 - [[rules-end-conversation-options]] — خيارات مزامنة prod ← dev، دمج PRs، وتنظيف الفروع.
 - [[rules-merge-into-dev]] / [[rules-pull-requests]] / [[rules-non-production-mode]] — مسار الدمج وطلبات السحب.
 - [[rules-branch-cleanup]] / [[rules-branch-cleanup-advanced]] — تنظيف الفروع المدمجة و`[gone]`.

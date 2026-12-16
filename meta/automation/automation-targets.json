@@ -14,9 +14,7 @@
     "C:\\codig\\abujena_dawajen": [
       "HishamKoptaN/elnada"
     ],
-    "C:\\codig\\ads": [
-      "HishamKoptaN/ads"
-    ],
+    "C:\\codig\\ads": [],
     "C:\\codig\\elzefir": [
       "HishamKoptaN/elzefir",
       "HishamKoptaN/elzefir_dash"
@@ -43,14 +41,39 @@
     "C:\\codig\\hisham_zakaria": "hisham_zakaria",
     "C:\\codig\\rules": "rules"
   },
+  "instructionFile": "C:\\codig\\rules\\meta\\automation\\prompts\\hitl-suggestion-prompt.md",
   "automationIdByRoot": {
-    "C:\\codig\\abu-saree": "aut_2780c12120015ecXaXZrKZCkNi",
-    "C:\\codig\\abujena_dawajen": "aut_277b9e665001bnadoWbmMuWs22",
-    "C:\\codig\\elzefir": "aut_27788ac3c00105QwW6wvWLXL1C",
-    "C:\\codig\\fakhama-alayat": "aut_2780c1f4c0015mOvLA7hHoAimZ",
-    "C:\\codig\\greensouq": "aut_2780a602d001r5abzTXCKzzeMI",
-    "C:\\codig\\rules": "aut_27780c5d600122aropfJ407jXg"
+    "C:\\codig\\abu-saree": "aut_27ef34a57001OXxr3TywU4BNok",
+    "C:\\codig\\abujena_dawajen": "aut_27ef34a67001LPV4cTTYjPJOv4",
+    "C:\\codig\\ads": "aut_27ef34a4d001LaWhonaI8zsksO",
+    "C:\\codig\\elzefir": "aut_27ef34a6e001j5H3Gd5hpPbi9y",
+    "C:\\codig\\fakhama-alayat": "aut_27f6b4421001JRCQHuVPbjfboi",
+    "C:\\codig\\greensouq": "aut_27ef34a77001fbTdfA5Yp2Dp5i",
+    "C:\\codig\\rules": "aut_27f60e62e001fH7osP35bUGcco"
   },
-  "devBranch": "dev",
-  "notes": "اسم منتج abujena بينما المسار والـ remote ما زالا باسم elnada لحين إتمام rename على GitHub. مستودع green_souq_api مستبعد نهائيًا من مساحة greensouq: لا يُسحب ولا يُفحص. مساحتا abu-saree وfakhama-alayat نائبتان حاليًا بلا مستودعات git؛ تُكتشف مستودعاتهما وتُسجّل في reposByRoot عند إضافتها. معرّفات الأوتوميشنات في automationIdByRoot هي المصدر المعتمد لتغطية كل مساحة عمل؛ لا تُستنتج التغطية من automation.list لأنها محصورة في مشروع الجلسة الحالية."
+  "hostSessionByRoot": {
+    "C:\\codig\\abu-saree": {
+      "promptHost": "ses_d82d8ab81ffeKBw6b2KO53Pa6B"
+    },
+    "C:\\codig\\abujena_dawajen": {
+      "promptHost": "ses_d82d89662ffejzBGe0qut6HrhQ"
+    },
+    "C:\\codig\\ads": {
+      "promptHost": "ses_d81cf0a85ffe6xwLO9KAoqExtP"
+    },
+    "C:\\codig\\elzefir": {
+      "promptHost": "ses_d82d88fdbffeWNOoG3RYIryMKS"
+    },
+    "C:\\codig\\fakhama-alayat": {
+      "promptHost": "ses_d82d89bcdffeTTE2geP4Cp5JdJ"
+    },
+    "C:\\codig\\greensouq": {
+      "promptHost": "ses_d82d889adffetcmYr9g11VOwee"
+    },
+    "C:\\codig\\rules": {
+      "promptHost": "ses_d82dbbe4affeEjWMVVumBlc8bk"
+    }
+  },
+  "schedule": "╪ú┘ê╪¬┘ê┘à┘è╪┤┘å ┘ê╪º╪¡╪» ┘ä┘â┘ä ┘à╪┤╪▒┘ê╪╣╪î ┘â┘ä ╪│╪º╪╣╪⌐╪î ╪¿┘à┘ê╪º╪╣┘è╪» ┘à╪¬╪¿╪º╪╣╪»╪⌐: rules 05╪î ads 13╪î abu-saree 20╪î fakhama-alayat 28╪î abujena 36╪î elzefir 44╪î greensouq 52 (Africa/Cairo). ╪¬╪│╪¬╪«╪»┘à ┘â┘ä ╪ú┘ê╪¬┘ê┘à┘è╪┤┘å ╪º┘ä╪¼┘ä╪│╪⌐╪º┘ä┘à╪╢┘è┘ü╪⌐ ╪º┘ä╪¡╪º┘ä┘è╪⌐ (Existing Pinned Session) ┘ê╪¬╪╣┘à┘ä ╪»╪º╪«┘ä ╪º┘ä┘à╪¡╪º╪»╪½╪⌐ ╪º┘ä╪ú╪│╪º╪│┘è╪⌐ ┘ä┘ä┘à╪┤╪▒┘ê╪╣╪î ┘à╪╣ ╪╕┘ç┘ê╪▒ ┘é╪º╪ª┘à╪⌐ ╪«┘è╪º╪▒╪º╪¬ HITL ┘â┘å╪º┘ü╪░╪⌐ ┘ü╪▒╪╣┘è╪⌐ ┘à┘ê╪╡┘ä╪⌐ ┘ä┘ä╪¼┘ä╪│╪⌐ ╪º┘ä╪ú┘à.",
+  "notes": "┘à╪╡╪»╪▒ ╪º┘ä╪¡┘é┘è┘é╪⌐ ╪º┘ä┘ê╪º╪¡╪» ┘ä╪│┘ä┘ê┘â ╪º┘ä╪ú┘ê╪¬┘ê┘à┘è╪┤┘å ┘ç┘ê meta/automation/prompts/hitl-suggestion-prompt.md. Projektrules ╪¬┘à ╪¬╪¡╪»┘è╪½┘ç ┘ä┘è╪╣┘à┘ä ╪¿╪╡┘è╪║╪⌐ `to: {session: <sessionID>}` ┘à┘à╪º ┘è╪¼╪╣┘ä ┘å╪º┘ü╪░╪⌐ ╪º┘ä┘ê┘â┘è┘ä ╪º┘ä┘ü╪▒╪╣┘è╪⌐ rooted ╪»╪º╪«┘ä ╪º┘ä╪¼┘ä╪│╪⌐╪º┘ä┘à╪╢┘è┘ü╪⌐ ╪º┘ä╪▒╪ª┘è╪│┘è╪⌐ ┘ä┘ä┘à╪┤╪▒┘ê╪╣ (╪¿╪»┘ä╪º┘ï ┘à┘å ╪¼┘ä╪│╪⌐ ┘à╪│╪¬┘é┘ä╪⌐). ╪¼┘à┘è╪╣ ╪º┘ä╪ú┘ê╪¬┘ê┘à┘è╪┤┘å╪º╪¬ ╪º┘ä┘Ç7 ╪¬╪╣┘à┘ä ╪¿┘å╪¼╪º╪¡ (runs + outcome=fired). ╪º╪│┘à ┘à┘å╪¬╪¼ abujena ╪¿┘è┘å┘à╪º ╪º┘ä┘à╪│╪º╪▒ ┘ê╪º┘ä┘Ç remote ┘à╪º ╪▓╪º┘ä╪º ╪¿╪º╪│┘à elnada ┘ä╪¡┘è┘å ╪Ñ╪¬┘à╪º┘à rename ╪╣┘ä┘ë GitHub. ┘à╪│╪¬┘ê╪»╪╣ green_souq_api ┘à╪│╪¬╪¿╪╣╪» ┘å┘ç╪º╪ª┘è┘ï╪º ┘à┘å ┘à╪│╪º╪¡╪⌐ greensouq: ┘ä╪º ┘è┘Å╪│╪¡╪¿ ┘ê┘ä╪º ┘è┘Å┘ü╪¡╪╡."
 }
