@@ -1,6 +1,7 @@
 {
   "roots": [
     "C:\\codig\\abu-saree",
+    "C:\\codig\\ads",
     "C:\\codig\\abujena_dawajen",
     "C:\\codig\\ads",
     "C:\\codig\\elzefir",
@@ -10,6 +11,9 @@
   ],
   "reposByRoot": {
     "C:\\codig\\abu-saree": [],
+    "C:\\codig\\ads": [
+      "HishamKoptaN/ads"
+    ],
     "C:\\codig\\abujena_dawajen": [
       "HishamKoptaN/elnada"
     ],
@@ -33,6 +37,7 @@
   },
   "namesByRoot": {
     "C:\\codig\\abu-saree": "abu-saree",
+    "C:\\codig\\ads": "ads",
     "C:\\codig\\abujena_dawajen": "abujena",
     "C:\\codig\\ads": "ads",
     "C:\\codig\\elzefir": "elzefir",
