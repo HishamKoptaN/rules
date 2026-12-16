@@ -5,6 +5,7 @@
     "C:\\codig\\elzefir",
     "C:\\codig\\fakhama-alayat",
     "C:\\codig\\greensouq",
+    "C:\\codig\\hisham_zakaria",
     "C:\\codig\\rules"
   ],
   "reposByRoot": {
@@ -23,6 +24,9 @@
       "HishamKoptaN/green-souq",
       "HishamKoptaN/greensoouq_dash"
     ],
+    "C:\\codig\\hisham_zakaria": [
+      "HishamKoptaN/portfolio"
+    ],
     "C:\\codig\\rules": [
       "HishamKoptaN/rules"
     ]
@@ -33,6 +37,7 @@
     "C:\\codig\\elzefir": "elzefir",
     "C:\\codig\\fakhama-alayat": "fakhama-alayat",
     "C:\\codig\\greensouq": "greensouq",
+    "C:\\codig\\hisham_zakaria": "hisham_zakaria",
     "C:\\codig\\rules": "rules"
   },
   "automationIdByRoot": {
@@ -41,6 +46,7 @@
     "C:\\codig\\elzefir": "aut_27788ac3c00105QwW6wvWLXL1C",
     "C:\\codig\\fakhama-alayat": "aut_2780c1f4c0015mOvLA7hHoAimZ",
     "C:\\codig\\greensouq": "aut_2780a602d001r5abzTXCKzzeMI",
+    "C:\\codig\\hisham_zakaria": "aut_2800f3a11001iyLylYZ4gGvIRr",
     "C:\\codig\\rules": "aut_27780c5d600122aropfJ407jXg"
   },
   "devBranch": "dev",
