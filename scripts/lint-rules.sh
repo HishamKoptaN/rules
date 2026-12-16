@@ -64,6 +64,39 @@ for f in "${rule_files[@]}"; do
   { grep -q "\[\[${name}\]\]" rules.md || grep -q "\[\[${base}\]\]" rules.md; } || { echo "ERROR: $f is not referenced in rules.md"; errors=1; }
 done
 
+# 8) automation-targets.json consistency (no duplicates, no unknown/missing keys)
+targets="meta/automation/automation-targets.json"
+if [ -f "$targets" ]; then
+  ps_cmd=""
+  if command -v pwsh >/dev/null 2>&1; then ps_cmd="pwsh"; elif command -v powershell.exe >/dev/null 2>&1; then ps_cmd="powershell.exe"; fi
+  if [ -n "$ps_cmd" ]; then
+    ps_check=$($ps_cmd -NoProfile -Command "
+      \$t = Get-Content -Raw '$targets' | ConvertFrom-Json
+      \$errs = @()
+      \$roots = @(\$t.roots)
+      \$dups = \$roots | Group-Object | Where-Object { \$_.Count -gt 1 } | Select-Object -ExpandProperty Name
+      if (\$dups) { \$errs += 'duplicate roots: ' + (\$dups -join ', ') }
+      foreach (\$map in 'reposByRoot','namesByRoot','automationIdByRoot') {
+        \$obj = \$t.\$map
+        if (\$null -eq \$obj) { \$errs += \"missing map: \$map\"; continue }
+        \$keys = @(\$obj.PSObject.Properties.Name)
+        foreach (\$k in \$keys) { if (\$roots -notcontains \$k) { \$errs += \"unknown key in \${map}: \$k\" } }
+        if (\$map -ne 'automationIdByRoot') {
+          foreach (\$r in \$roots) { if (\$keys -notcontains \$r) { \$errs += \"missing key in \${map}: \$r\" } }
+        }
+      }
+      \$errs -join \"\`n\"
+    " 2>/dev/null | tr -d '\r')
+  fi
+  if [ -n "${ps_check:-}" ]; then
+    while IFS= read -r line; do
+      [ -n "$line" ] || continue
+      echo "ERROR: automation-targets: $line"
+      errors=1
+    done <<< "$ps_check"
+  fi
+fi
+
 if [ "$errors" -eq 0 ]; then
   echo "== OK: all rules files are valid =="
 fi
