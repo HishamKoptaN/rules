@@ -36,10 +36,10 @@
   "automationIdByRoot": {
     "C:\\codig\\abu-saree": "aut_2780c12120015ecXaXZrKZCkNi",
     "C:\\codig\\abujena_dawajen": "aut_277b9e665001bnadoWbmMuWs22",
-    "C:\\codig\\elzefir": "aut_27788ac3c00105QwW6wvWLXL1C",
+<    "C:\\codig\\elzefir": "aut_27a7db78b001S6kGR4sTjVFNsu",
     "C:\\codig\\fakhama-alayat": "aut_27ab63360001rbER2vnRUF58hp",
     "C:\\codig\\greensouq": "aut_2780a602d001r5abzTXCKzzeMI",
-    "C:\\codig\\rules": "aut_27780c5d600122aropfJ407jXg"
+    "C:\\codig\\rules": "aut_27a8b4224001H0XNtw9oYg79aQ"
   },
   "devBranch": "dev",
   "notes": "اسم منتج abujena بينما المسار والـ remote ما زالا باسم elnada لحين إتمام rename على GitHub. مستودع green_souq_api مستبعد نهائيًا من مساحة greensouq: لا يُسحب ولا يُفحص. مساحتا abu-saree وfakhama-alayat نائبتان حاليًا بلا مستودعات git؛ تُكتشف مستودعاتهما وتُسجّل في reposByRoot عند إضافتها. معرّفات الأوتوميشنات في automationIdByRoot هي المصدر المعتمد لتغطية كل مساحة عمل؛ لا تُستنتج التغطية من automation.list لأنها محصورة في مشروع الجلسة الحالية."
