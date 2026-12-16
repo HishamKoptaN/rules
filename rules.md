@@ -84,6 +84,7 @@ rules/
 - [[rules-change-summary]] — ملخص مختصر للتغييرات مع كل commit وربطه بالـ PR.
 - [[rules-end-conversation-options]] — في نهاية المحادثة: خيارات مزامنة prod ← dev، دمج PRs، وتنظيف الفروع المدمجة محلياً وبعيداً.
 - [[rules-git-status-report]] — في نهاية كل رد/محادثة: حالة المستودع (الفروع المحلية والبعيدة) وعدد طلبات السحب المفتوحة.
+- [[rules-arabic-response-formatting]] — تنسيق الردود العربية بلا خلط: جُمل عربية قصيرة، والمعرّفات والأرقام في أسطر أو خلايا مستقلة.
 - [[rules-google-stitch-design]] — طلب تصاميل من Google Stitch عند الحاجة إلى تصميم؛ معظم المشاريع لدينا لديها مشروع Stitch باسم مطابق تقريبًا.
 - [[rules-headless-service-access]] — الوصول البرمجي (MCP/API/CLI) لخدمات مثل Firebase وGoogle Console وShorebird بدل التصفح.
 - [[rules-automation-coverage]] — كل مشروع لازم يكون فيه أوتوميشن؛ إن ما وُجد يقترح الوكيل إضافته، والموقوف يُحتسب موجوداً.

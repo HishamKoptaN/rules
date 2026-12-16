@@ -1,0 +1,70 @@
+{
+  "$schema": "../schema/project-environment.schema.json",
+  "name": "fakhama-alayat",
+  "kind": "flutter_web",
+  "repository": "https://github.com/HishamKoptaN/fakhama-alayat.git",
+  "devBranch": "dev",
+  "prodBranch": "prod",
+  "envSelection": {
+    "mechanism": "dart-define",
+    "variable": "ENV",
+    "defaultEnvironment": "dev"
+  },
+  "flutter": {
+    "envInterface": "lib/config/env.dart",
+    "devEnv": "lib/config/envs/dev_env.dart",
+    "prodEnv": "lib/config/envs/prod_env.dart",
+    "localDevUrl": "http://127.0.0.1:8000"
+  },
+  "firebase": {
+    "projects": {
+      "default": "fakhama-alayat-dev",
+      "dev": "fakhama-alayat-dev",
+      "prod": "fakhama-alayat"
+    },
+    "hostingTargets": {
+      "fakhama-alayat-dev": {
+        "hosting": {
+          "dev": [
+            "fakhama-alayat-dev"
+          ]
+        }
+      },
+      "fakhama-alayat": {
+        "hosting": {
+          "prod": [
+            "fakhama-alayat"
+          ]
+        }
+      }
+    },
+    "publicDir": "build/web",
+    "channelId": "live"
+  },
+  "environments": {
+    "dev": {
+      "name": "dev",
+      "hosting": {
+        "provider": "firebase-hosting",
+        "projectId": "fakhama-alayat-dev",
+        "target": "dev",
+        "workflow": ".github/workflows/ci-cd-pipeline.yml"
+      },
+      "url": "https://fakhama-alayat-dev.web.app",
+      "isProduction": false,
+      "testingAllowed": true
+    },
+    "prod": {
+      "name": "prod",
+      "hosting": {
+        "provider": "firebase-hosting",
+        "projectId": "fakhama-alayat",
+        "target": "prod",
+        "workflow": ".github/workflows/ci-cd-pipeline.yml"
+      },
+      "url": "https://fakhama-alayat.web.app",
+      "isProduction": true,
+      "testingAllowed": false
+    }
+  }
+}
