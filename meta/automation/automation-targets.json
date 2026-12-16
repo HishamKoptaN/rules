@@ -2,9 +2,11 @@
   "roots": [
     "C:\\codig\\abu-saree",
     "C:\\codig\\abujena_dawajen",
+    "C:\\codig\\ads",
     "C:\\codig\\elzefir",
     "C:\\codig\\fakhama-alayat",
     "C:\\codig\\greensouq",
+    "C:\\codig\\gym",
     "C:\\codig\\hisham_zakaria",
     "C:\\codig\\rules"
   ],
@@ -15,6 +17,9 @@
     "C:\\codig\\abujena_dawajen": [
       "HishamKoptaN/elnada"
     ],
+    "C:\\codig\\ads": [
+      "HishamKoptaN/ads"
+    ],
     "C:\\codig\\elzefir": [
       "HishamKoptaN/elzefir",
       "HishamKoptaN/elzefir_dash"
@@ -23,6 +28,9 @@
     "C:\\codig\\greensouq": [
       "HishamKoptaN/green-souq",
       "HishamKoptaN/greensoouq_dash"
+    ],
+    "C:\\codig\\gym": [
+      "HishamKoptaN/gym"
     ],
     "C:\\codig\\hisham_zakaria": [
       "HishamKoptaN/portfolio"
@@ -34,9 +42,11 @@
   "namesByRoot": {
     "C:\\codig\\abu-saree": "abu-saree",
     "C:\\codig\\abujena_dawajen": "abujena",
+    "C:\\codig\\ads": "ads",
     "C:\\codig\\elzefir": "elzefir",
     "C:\\codig\\fakhama-alayat": "fakhama-alayat",
     "C:\\codig\\greensouq": "greensouq",
+    "C:\\codig\\gym": "gym",
     "C:\\codig\\hisham_zakaria": "hisham_zakaria",
     "C:\\codig\\rules": "rules"
   },
@@ -50,5 +60,5 @@
     "C:\\codig\\rules": "aut_27780c5d600122aropfJ407jXg"
   },
   "devBranch": "dev",
-  "notes": "اسم منتج abujena بينما المسار والـ remote ما زالا باسم elnada لحين إتمام rename على GitHub. مستودع green_souq_api مستبعد نهائيًا من مساحة greensouq: لا يُسحب ولا يُفحص. مساحتا abu-saree وfakhama-alayat نائبتان حاليًا بلا مستودعات git؛ تُكتشف مستودعاتهما وتُسجّل في reposByRoot عند إضافتها. معرّفات الأوتوميشنات في automationIdByRoot هي المصدر المعتمد لتغطية كل مساحة عمل؛ لا تُستنتج التغطية من automation.list لأنها محصورة في مشروع الجلسة الحالية."
+  "notes": "اسم منتج abujena بينما المسار والـ remote ما زالا باسم elnada لحين إتمام rename على GitHub. مستودع green_souq_api مستبعد نهائيًا من مساحة greensouq: لا يُسحب ولا يُفحص. gym_dash نسخة ثانية من مستودع gym نفسه؛ تُغطى من أوتوميشن gym ولا تحتاج تسجيلًا مستقلًا. مساحتا abu-saree وfakhama-alayat نائبتان حاليًا بلا مستودعات git؛ تُكتشف مستودعاتهما وتُسجّل في reposByRoot عند إضافتها. معرّفات الأوتوميشنات في automationIdByRoot هي المصدر المعتمد لتغطية كل مساحة عمل؛ لا تُستنتج التغطية من automation.list لأنها محصورة في مشروع الجلسة الحالية."
 }
