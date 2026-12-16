@@ -12,7 +12,9 @@
     "C:\\codig\\rules"
   ],
   "reposByRoot": {
-    "C:\\codig\\abu-saree": [],
+    "C:\\codig\\abu-saree": [
+      "HishamKoptaN/abu-saree"
+    ],
     "C:\\codig\\abujena_dawajen": [
       "HishamKoptaN/elnada"
     ],
