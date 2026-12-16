@@ -8,6 +8,7 @@
     "C:\\codig\\greensouq",
     "C:\\codig\\gym",
     "C:\\codig\\gym_dash",
+    "C:\\codig\\hisham_zakaria",
     "C:\\codig\\rules"
   ],
   "reposByRoot": {
@@ -31,6 +32,9 @@
     "C:\\codig\\gym_dash": [
       "HishamKoptaN/gym"
     ],
+    "C:\\codig\\hisham_zakaria": [
+      "HishamKoptaN/portfolio"
+    ],
     "C:\\codig\\rules": [
       "HishamKoptaN/rules"
     ]
@@ -44,6 +48,7 @@
     "C:\\codig\\greensouq": "greensouq",
     "C:\\codig\\gym": "gym",
     "C:\\codig\\gym_dash": "gym_dash",
+    "C:\\codig\\hisham_zakaria": "hisham_zakaria",
     "C:\\codig\\rules": "rules"
   },
   "instructionFile": "C:\\codig\\rules\\meta\\automation\\prompts\\hitl-suggestion-prompt.md",
