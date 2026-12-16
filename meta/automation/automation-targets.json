@@ -2,6 +2,7 @@
   "roots": [
     "C:\\codig\\abu-saree",
     "C:\\codig\\abujena_dawajen",
+    "C:\\codig\\ads",
     "C:\\codig\\elzefir",
     "C:\\codig\\fakhama-alayat",
     "C:\\codig\\greensouq",
@@ -12,6 +13,7 @@
     "C:\\codig\\abujena_dawajen": [
       "HishamKoptaN/elnada"
     ],
+    "C:\\codig\\ads": [],
     "C:\\codig\\elzefir": [
       "HishamKoptaN/elzefir",
       "HishamKoptaN/elzefir_dash"
@@ -28,19 +30,45 @@
   "namesByRoot": {
     "C:\\codig\\abu-saree": "abu-saree",
     "C:\\codig\\abujena_dawajen": "abujena",
+    "C:\\codig\\ads": "ads",
     "C:\\codig\\elzefir": "elzefir",
     "C:\\codig\\fakhama-alayat": "fakhama-alayat",
     "C:\\codig\\greensouq": "greensouq",
     "C:\\codig\\rules": "rules"
   },
+  "instructionFile": "C:\\codig\\rules\\meta\\automation\\prompts\\hitl-suggestion-prompt.md",
   "automationIdByRoot": {
-    "C:\\codig\\abu-saree": "aut_2780c12120015ecXaXZrKZCkNi",
-    "C:\\codig\\abujena_dawajen": "aut_277b9e665001bnadoWbmMuWs22",
-    "C:\\codig\\elzefir": "aut_27788ac3c00105QwW6wvWLXL1C",
-    "C:\\codig\\fakhama-alayat": "aut_2780c1f4c0015mOvLA7hHoAimZ",
-    "C:\\codig\\greensouq": "aut_2780a602d001r5abzTXCKzzeMI",
-    "C:\\codig\\rules": "aut_27780c5d600122aropfJ407jXg"
+    "C:\\codig\\abu-saree": "aut_27ef34a57001OXxr3TywU4BNok",
+    "C:\\codig\\abujena_dawajen": "aut_27ef34a67001LPV4cTTYjPJOv4",
+    "C:\\codig\\ads": "aut_27ef34a4d001LaWhonaI8zsksO",
+    "C:\\codig\\elzefir": "aut_27ef34a6e001j5H3Gd5hpPbi9y",
+    "C:\\codig\\fakhama-alayat": "aut_27ef34a5d001hFX2McrRJ04bjP",
+    "C:\\codig\\greensouq": "aut_27ef34a77001fbTdfA5Yp2Dp5i",
+    "C:\\codig\\rules": "aut_27f60e62e001fH7osP35bUGcco"
   },
-  "devBranch": "dev",
-  "notes": "اسم منتج abujena بينما المسار والـ remote ما زالا باسم elnada لحين إتمام rename على GitHub. مستودع green_souq_api مستبعد نهائيًا من مساحة greensouq: لا يُسحب ولا يُفحص. مساحتا abu-saree وfakhama-alayat نائبتان حاليًا بلا مستودعات git؛ تُكتشف مستودعاتهما وتُسجّل في reposByRoot عند إضافتها. معرّفات الأوتوميشنات في automationIdByRoot هي المصدر المعتمد لتغطية كل مساحة عمل؛ لا تُستنتج التغطية من automation.list لأنها محصورة في مشروع الجلسة الحالية."
+  "hostSessionByRoot": {
+    "C:\\codig\\abu-saree": {
+      "promptHost": "ses_d82d8ab81ffeKBw6b2KO53Pa6B"
+    },
+    "C:\\codig\\abujena_dawajen": {
+      "promptHost": "ses_d82d89662ffejzBGe0qut6HrhQ"
+    },
+    "C:\\codig\\ads": {
+      "promptHost": "ses_d81cf0a85ffe6xwLO9KAoqExtP"
+    },
+    "C:\\codig\\elzefir": {
+      "promptHost": "ses_d82d88fdbffeWNOoG3RYIryMKS"
+    },
+    "C:\\codig\\fakhama-alayat": {
+      "promptHost": "ses_d82d89bcdffeTTE2geP4Cp5JdJ"
+    },
+    "C:\\codig\\greensouq": {
+      "promptHost": "ses_d82d889adffetcmYr9g11VOwee"
+    },
+    "C:\\codig\\rules": {
+      "promptHost": "ses_d82dbbe4affeEjWMVVumBlc8bk"
+    }
+  },
+  "schedule": "أوتوميشن واحد لكل مشروع، كل ساعة، بمواعيد متباعدة: rules 05، ads 13، abu-saree 20، fakhama-alayat 28، abujena 36، elzefir 44، greensouq 52 (Africa/Cairo). تستخدم كل أوتوميشن الجلسةالمضيفة الحالية (Existing Pinned Session) وتعمل داخل المحادثة الأساسية للمشروع، مع ظهور قائمة خيارات HITL كنافذة فرعية موصلة للجلسة الأم.",
+  "notes": "مصدر الحقيقة الواحد لسلوك الأوتوميشن هو meta/automation/prompts/hitl-suggestion-prompt.md. Projektrules تم تحديثه ليعمل بصيغة `to: {session: <sessionID>}` مما يجعل نافذة الوكيل الفرعية rooted داخل الجلسةالمضيفة الرئيسية للمشروع (بدلاً من جلسة مستقلة). جميع الأوتوميشنات الـ7 تعمل بنجاح (runs + outcome=fired). اسم منتج abujena بينما المسار والـ remote ما زالا باسم elnada لحين إتمام rename على GitHub. مستودع green_souq_api مستبعد نهائيًا من مساحة greensouq: لا يُسحب ولا يُفحص."
 }
