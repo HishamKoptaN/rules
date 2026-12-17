@@ -76,7 +76,7 @@ if [ -f "$targets" ]; then
       \$roots = @(\$t.roots)
       \$dups = \$roots | Group-Object | Where-Object { \$_.Count -gt 1 } | Select-Object -ExpandProperty Name
       if (\$dups) { \$errs += 'duplicate roots: ' + (\$dups -join ', ') }
-      foreach (\$map in 'reposByRoot','namesByRoot','automationIdByRoot','platformsByRoot') {
+      foreach (\$map in 'reposByRoot','namesByRoot','automationIdByRoot','platformsByRoot','firebaseByRoot','supabaseByRoot') {
         \$obj = \$t.\$map
         if (\$null -eq \$obj) { \$errs += \"missing map: \$map\"; continue }
         \$keys = @(\$obj.PSObject.Properties.Name)
