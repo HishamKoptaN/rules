@@ -71,7 +71,11 @@
     "C:\\codig\\fakhama-alayat": [],
     "C:\\codig\\greensouq": [],
     "C:\\codig\\gym": [],
-    "C:\\codig\\hisham_zakaria": [],
+    "C:\\codig\\hisham_zakaria": [
+      "web",
+      "android",
+      "ios"
+    ],
     "C:\\codig\\rules": []
   },
   "devBranch": "dev",
