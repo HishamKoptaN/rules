@@ -60,5 +60,5 @@
     "C:\\codig\\rules": "aut_27780c5d600122aropfJ407jXg"
   },
   "devBranch": "dev",
-  "notes": "اسم منتج abujena بينما المسار والـ remote ما زالا باسم elnada لحين إتمام rename على GitHub. مستودع green_souq_api مستبعد نهائيًا من مساحة greensouq: لا يُسحب ولا يُفحص. gym_dash نسخة ثانية من مستودع gym نفسه؛ تُغطى من أوتوميشن gym ولا تحتاج تسجيلًا مستقلًا. مساحتا abu-saree وfakhama-alayat نائبتان حاليًا بلا مستودعات git؛ تُكتشف مستودعاتهما وتُسجّل في reposByRoot عند إضافتها. معرّفات الأوتوميشنات في automationIdByRoot هي المصدر المعتمد لتغطية كل مساحة عمل؛ لا تُستنتج التغطية من automation.list لأنها محصورة في مشروع الجلسة الحالية."
+  "notes": "اسم منتج abujena بينما المسار والـ remote ما زالا باسم elnada لحين إتمام rename على GitHub. مستودع green_souq_api مستبعد نهائيًا من مساحة greensouq: لا يُسحب ولا يُفحص. gym_dash الآن داخل مساحة gym كمجلد فرعي؛ تُغطى من أوتوميشن gym ولا تحتاج تسجيلًا مستقلًا. مساحتا abu-saree وfakhama-alayat نائبتان حاليًا بلا مستودعات git؛ تُكتشف مستودعاتهما وتُسجّل في reposByRoot عند إضافتها. معرّفات الأوتوميشنات في automationIdByRoot هي المصدر المعتمد لتغطية كل مساحة عمل؛ لا تُستنتج التغطية من automation.list لأنها محصورة في مشروع الجلسة الحالية."
 }
