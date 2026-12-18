@@ -62,7 +62,9 @@
     "C:\\codig\\rules": "aut_27780c5d600122aropfJ407jXg"
   },
   "platformsByRoot": {
-    "C:\\codig\\abu-saree": [],
+    "C:\\codig\\abu-saree": [
+      "web"
+    ],
     "C:\\codig\\abujena_dawajen": [],
     "C:\\codig\\ads": [],
     "C:\\codig\\elzefir": [
