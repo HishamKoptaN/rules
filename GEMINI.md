@@ -89,6 +89,7 @@ Each rule group lives in its own folder by specialty.
 ## `ui/` — Layout & Components
 @[Component Rules](ui/rules-components.md)
 @[No Web HTML/JS (Flutter-Dart Only)](ui/rules-no-web-html-js.md)
+@[Skeleton Loading Rule](ui/rules-skeleton-loading.md)
 @[Responsive Design Rules (Mobile-First)](ui/rules-responsive.md)
 
 ## `packages/` — Stack & Dependencies
