@@ -92,6 +92,7 @@ Each rule group lives in its own folder by specialty.
 @[Responsive Design Rules (Mobile-First)](ui/rules-responsive.md)
 
 ## `packages/` — Stack & Dependencies
+@[No Native Storage Rule](packages/storage/rules-no-native-storage.md)
 @[Backend Services Rule](packages/rules-backend-services.md)
 @[Error Handler Package Rule](packages/rules-error-handler.md)
 @[Packages Add-Ons](packages/rules-packages-add-ons.md)
