@@ -57,9 +57,10 @@ metadata:
 ## فحص GitHub Actions وحالة الفروع (إلزامي في كل دورة)
 
 ### GitHub Actions
-- افحص تشغيلات المشروع: `gh run list --limit 10` (أو `gh run list --repo <owner/repo>`).
+- افحص آخر أحداث/تشغيلات المشروع: `gh run list --limit 10` (أو `gh run list --repo <owner/repo>`).
 - لكل تشغيل فاشل (`failure` / `timed_out` / `cancelled`): `gh run view <run-id> --log-failed` واستخرج الخطأ الجذري (الملف، السطر، السبب).
-- أبلغني بجدول قصير: الـ workflow، الفرع، الـ commit، الخطأ الجذري، وهل هو عابر أم يحتاج إصلاحاً. أدرج الإصلاح ضمن الاقتراحات إن أمكن.
+- تحقق من نجاح البناء للمنصات المستهدفة (حسب `platformsByRoot`) لكل بيئة على حدا (`dev`/`prod`) من نتائج Actions/الـ workflows ذات الصلة.
+- أبلغني بجدول/ملخص قصير يشمل: الـ workflow، الفرع/البيئة، الـ commit، حالة البناء لكل منصة مستهدفة (مثال: Web ✅ Android ✅ iOS ❌) لكل بيئة، والخطأ الجذري إن وُجد وهل هو عابر أم يحتاج إصلاحاً. أدرج الإصلاح ضمن الاقتراحات إن أمكن.
 
 ### حالة الفروع وطلبات السحب
 - `git fetch --prune` ثم `git branch -vv` و`git branch -r`.
