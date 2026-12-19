@@ -63,6 +63,7 @@ rules/
 - [[rules-responsive]] — تصميم Mobile-first أولًا، ثم تكيف الويب/التابلت مع امتدادات ScreenUtil.
 
 ## `packages/` — Stack & Dependencies
+- [[rules-no-native-storage]] — يُمنع Firebase/Supabase Storage للملفات إلا بأمر مباشر؛ الوسائط على Cloudinary.
 - [[rules-backend-services]] — الخدمات الخلفية الحالية Firebase وSupabase؛ لا Laravel + MySQL لمشاريع جديدة.
 - [[rules-error-handler-package]] — استخدام `error_handler` كمكتبة git لكل معالجة أخطاء، دون كود مخصص داخل المشاريع.
 - [[rules-packages]] — حزم الـ Baseline، حزمك الداخلية، dev dependencies، والحزم الممنوعة.
