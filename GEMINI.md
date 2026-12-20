@@ -118,6 +118,7 @@ Each rule group lives in its own folder by specialty.
 @[Google Stitch Design Rule](meta/design/rules-google-stitch-design.md)
 @[Non-Production Mode Rule](meta/flags/rules-non-production-mode.md)
 @[Headless Service Access Rule](meta/integrations/rules-headless-service-access.md)
+@[Real Browser Login Rule](meta/integrations/rules-real-browser-login.md)
 @[Task Planning Rule](meta/planning/rules-task-planning.md)
 @[End-of-Conversation Options Rule](meta/reporting/rules-end-conversation-options.md)
 @[Auto Session Title Rule](meta/sessions/rules-auto-session-title.md)
