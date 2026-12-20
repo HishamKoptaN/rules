@@ -3,6 +3,7 @@
     "C:\\codig\\abu-saree",
     "C:\\codig\\abujena_dawajen",
     "C:\\codig\\ads",
+    "C:\\codig\\deliverat",
     "C:\\codig\\elzefir",
     "C:\\codig\\fakhama-alayat",
     "C:\\codig\\greensouq",
@@ -19,6 +20,11 @@
     ],
     "C:\\codig\\ads": [
       "HishamKoptaN/ads"
+    ],
+    "C:\\codig\\deliverat": [
+      "HishamKoptaN/deliverat_client",
+      "HishamKoptaN/deliverat_captain",
+      "HishamKoptaN/deliverat_dash"
     ],
     "C:\\codig\\elzefir": [
       "HishamKoptaN/elzefir",
@@ -43,6 +49,7 @@
     "C:\\codig\\abu-saree": "abu-saree",
     "C:\\codig\\abujena_dawajen": "abujena",
     "C:\\codig\\ads": "ads",
+    "C:\\codig\\deliverat": "deliverat",
     "C:\\codig\\elzefir": "elzefir",
     "C:\\codig\\fakhama-alayat": "fakhama-alayat",
     "C:\\codig\\greensouq": "greensouq",
@@ -67,6 +74,7 @@
     ],
     "C:\\codig\\abujena_dawajen": [],
     "C:\\codig\\ads": [],
+    "C:\\codig\\deliverat": [],
     "C:\\codig\\elzefir": [
       "web",
       "android",
