@@ -89,6 +89,7 @@ Each rule group lives in its own folder by specialty.
 ## `ui/` — Layout & Components
 @[Component Rules](ui/rules-components.md)
 @[No Web HTML/JS (Flutter-Dart Only)](ui/rules-no-web-html-js.md)
+@[Skeleton Loading Rule](ui/rules-skeleton-loading.md)
 @[Responsive Design Rules (Mobile-First)](ui/rules-responsive.md)
 
 ## `packages/` — Stack & Dependencies
@@ -118,6 +119,7 @@ Each rule group lives in its own folder by specialty.
 @[Google Stitch Design Rule](meta/design/rules-google-stitch-design.md)
 @[Non-Production Mode Rule](meta/flags/rules-non-production-mode.md)
 @[Headless Service Access Rule](meta/integrations/rules-headless-service-access.md)
+@[Real Browser Login Rule](meta/integrations/rules-real-browser-login.md)
 @[Task Planning Rule](meta/planning/rules-task-planning.md)
 @[End-of-Conversation Options Rule](meta/reporting/rules-end-conversation-options.md)
 @[Auto Session Title Rule](meta/sessions/rules-auto-session-title.md)
