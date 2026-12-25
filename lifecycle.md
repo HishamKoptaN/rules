@@ -21,8 +21,8 @@
 
 - [[architecture]] / [[rules-bloc]] / [[rules-file-structure]] / [[rules-action-buttons]] — بنية الكود وإدارة الحالة.
 - [[rules-dart-syntax]] / [[rules-theming]] / [[rules-documentation-language]] — صياغة Dart والـ Theme والتوثيق.
-- [[rules-responsive]] / [[rules-components]] / [[rules-no-web-html-js]] — الواجهات.
-- [[rules-no-native-storage]] / [[rules-error-handler-package]] — معالجة الأخطاء عبر الحزمة.
+- [[rules-skeleton-loading]] / [[rules-responsive]] / [[rules-components]] / [[rules-no-web-html-js]] — الواجهات.
+- [[rules-error-handler-package]] — معالجة الأخطاء عبر الحزمة.
 - [[rules-feature-structure]] / [[rules-laravel-naming]] / [[rules-laravel-lint]] — مشاريع Laravel.
 - [[rules-test-all-parts]] / [[rules-min-test-coverage]] — الاختبارات أثناء البناء.
 - [[rules-headless-service-access]] / [[rules-hitl-automation]] / [[rules-hitl-suggestion-prompt]] / [[rules-automation-coverage]] — الوصول للخدمات والأتمتة، والتأكد أن لكل مشروع أوتوميشن.

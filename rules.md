@@ -60,6 +60,7 @@ rules/
 ## `ui/` — Layout & Components
 - [[rules-components]] — `CustomPhoneFormField` وأيقونات FontAwesome / Lucide فقط.
 - [[rules-no-web-html-js]] — يُمنع بناء صفحات/أكواد بـ HTML/JS داخل `web/`؛ تُبنى بـ Flutter/Dart.
+- [[rules-skeleton-loading]] — أي صفحة/قائمة في حالة التحميل تستخدم Skeleton بدل الدائرة الدوارة.
 - [[rules-responsive]] — تصميم Mobile-first أولًا، ثم تكيف الويب/التابلت مع امتدادات ScreenUtil.
 
 ## `packages/` — Stack & Dependencies
